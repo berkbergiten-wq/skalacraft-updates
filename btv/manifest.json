@@ -1,6 +1,6 @@
 {
  "game": "btv",
- "version": "2.1.1",
+ "version": "2.1.2",
  "exe": "Behind The Vault.exe",
  "files": [
   {
@@ -12,8 +12,13 @@
   {
    "path": "Behind The Vault_Data/Managed/Assembly-CSharp.dll",
    "size": 1185280,
-   "sha256": "5303daf538c4cec9098cda70e060aba498b6524426b17211b85fc42eb3e2c5be",
-   "parts": []
+   "sha256": "89699758ee710a971b428bfa3caf6c06899c62dd06bfd790656267931d88b118",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-89699758ee710a97-0.gz",
+     "size": 481209
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/Managed/Mono.Security.dll",
@@ -305,9 +310,14 @@
   },
   {
    "path": "Behind The Vault_Data/Managed/Unity.Services.Authentication.PlayerAccounts.dll",
-   "size": 43008,
-   "sha256": "510f9a9eaa6a8826624dcb3e3eec5fea5b9b288accaf6485a0d1a10a303a5f33",
-   "parts": []
+   "size": 53248,
+   "sha256": "7e929ea5d8969f22d03db7d8e79433f289c3f6c56e6d5dc44f03649b4462491c",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-7e929ea5d8969f22-0.gz",
+     "size": 23162
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/Managed/Unity.Services.Authentication.dll",
@@ -1086,20 +1096,35 @@
   {
    "path": "Behind The Vault_Data/boot.config",
    "size": 156,
-   "sha256": "c19cd89bbeaaffb06501cef70f03cc417659dc75637887c7ec07c34bd51a5128",
-   "parts": []
+   "sha256": "3a2d32b222825517c58500ccbe737dd498d681654013fa9e7c99d13fbb7c190a",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-3a2d32b222825517-0.gz",
+     "size": 143
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/globalgamemanagers",
-   "size": 390388,
-   "sha256": "34d4f4191a09265b8262e2f43a682b60d29470273f44611d082973af2daa2797",
-   "parts": []
+   "size": 390420,
+   "sha256": "afb657e7d124b96ea6c3fc32d00f2760c7e6af3eddb34a9fc140ed7f2a3dcbe7",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-afb657e7d124b96e-0.gz",
+     "size": 136805
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/globalgamemanagers.assets",
-   "size": 1559464,
-   "sha256": "09ca0ec7391498e032153154f5a07517734568e455822459c91368a948a2ab5b",
-   "parts": []
+   "size": 1559656,
+   "sha256": "5455b0a17927e45aebdadf6c2c8145ad72e680fdbe2ddf0ff9b26a4f0606c9d5",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-5455b0a17927e45a-0.gz",
+     "size": 374968
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/globalgamemanagers.assets.resS",
@@ -1110,116 +1135,211 @@
   {
    "path": "Behind The Vault_Data/level0",
    "size": 1568,
-   "sha256": "760be9c73bc778b7abb9a5d0e60fcad5a9271f8f72339b2aec48de0bf27c9ebc",
-   "parts": []
+   "sha256": "e41b9543b3917cc2b9873ebc337eba402d1e49dd2865e21fee872b8b1804ff46",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-e41b9543b3917cc2-0.gz",
+     "size": 763
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level1",
    "size": 132224,
-   "sha256": "504213136ab8a65fb3f7c5488c7489b10f3a764d821652412bdc465fc2e1dfa7",
-   "parts": []
+   "sha256": "0d67bcb008f16c17225545f9ce08c28f202b730faeefc4cf2e257f1d546ddd6a",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-0d67bcb008f16c17-0.gz",
+     "size": 20536
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level10",
    "size": 56856,
-   "sha256": "25397f4189557057342e56c66dc509fde852428eadbce8476120a4947bc7806c",
-   "parts": []
+   "sha256": "58538a9a429cf1ac7f1e26a87f9bdbc46d4e6b2c10b7b593930baf5eb8b2daa8",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-58538a9a429cf1ac-0.gz",
+     "size": 10541
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level11",
    "size": 56840,
-   "sha256": "955d7b5818810c64e36211bfd65e362d670064726b1d0e4b668ea9252f9f0e57",
-   "parts": []
+   "sha256": "3435384496e6263931fb36929a771a42f3f69b8b88241c603f3c5fefd1aa68b8",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-3435384496e62639-0.gz",
+     "size": 10542
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level12",
    "size": 56856,
-   "sha256": "6329faf088d0d70637d732159aca7b7966614f3ef3230c5ee3098a3aa7d4426f",
-   "parts": []
+   "sha256": "dadc40ad2793b1f8b97ad71fa9c7dead26ef7464cd028e5eedda8f06079ab538",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-dadc40ad2793b1f8-0.gz",
+     "size": 10533
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level13",
    "size": 56824,
-   "sha256": "36c8c6db5f4f620c0c177738274fd4c9719a5c6bcdd1f952168fe8a1a003ea5c",
-   "parts": []
+   "sha256": "d2e725800ae7dad9dbc7c385b488cb343624a381dbed0ef061ee1fe801651a61",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-d2e725800ae7dad9-0.gz",
+     "size": 10540
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level14",
    "size": 56824,
-   "sha256": "e47b3a9dcc11daeccc89fbe310c5a50e856e3eff3dfc64cff5ec57c0a9da8a14",
-   "parts": []
+   "sha256": "c2c7a01dad9d8b7c5258ed424268cd8de1494c7d972ee3c8a9163be82c0d4eb5",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-c2c7a01dad9d8b7c-0.gz",
+     "size": 10537
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level15",
    "size": 56856,
-   "sha256": "2233025245f97713c90fccb17a1dcf552f7e6cf05923a4fc606a1f07a8b1b25e",
-   "parts": []
+   "sha256": "1a7a3cfb2a43d7d3a65e1e769c236bcbc038132d6b93a6a05ed564b7e911e193",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-1a7a3cfb2a43d7d3-0.gz",
+     "size": 10544
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level16",
    "size": 56824,
-   "sha256": "845f547a9d93d7dedbab9a450550e9d64d18d4e3ec7f0472f4e7307a88214598",
-   "parts": []
+   "sha256": "02a3393df69d68bb85884efa821387a0034998ebfde010cef54a1196cb4cbafb",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-02a3393df69d68bb-0.gz",
+     "size": 10530
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level17",
    "size": 56872,
-   "sha256": "9fd635997ce03a4af0fec17033ee1e849b5b73a86b60ee866032ad8817610df2",
-   "parts": []
+   "sha256": "e1651dc5d0421a985beed9f0520a61a12db565abe637b51c4ccb8c1faaace3cd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-e1651dc5d0421a98-0.gz",
+     "size": 10583
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level2",
    "size": 104796,
-   "sha256": "27b797963b8d68f8b27e5c6ecbd0de194f3adb18cccb925af20691114f5f6b93",
-   "parts": []
+   "sha256": "1e0676879b63068c7acbdefb8ba234e448f582c20b107c43d555c11c5bf8140f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-1e0676879b63068c-0.gz",
+     "size": 17100
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level3",
    "size": 691596,
-   "sha256": "6455ae221a342361fcd24820e513a901b774f999b6744384b315698b6ccfff2d",
-   "parts": []
+   "sha256": "88a85e017e4843ab3f0eaee8e896b29ccb27f2685b25e51f9e2a786540b83b01",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-88a85e017e4843ab-0.gz",
+     "size": 91587
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level4",
    "size": 211112,
-   "sha256": "d3c567c7ad0f9980daaf6333c4bd00df70ef17b6b5989720abe28aeb80adf8d5",
-   "parts": []
+   "sha256": "643349fc07d33d9da1f50ed371b389969e77c4cd235bbe0fd0a7131298948466",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-643349fc07d33d9d-0.gz",
+     "size": 27626
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level5",
    "size": 771452,
-   "sha256": "2fd3ac3e76f2564784be53b3661a1d3b51d8445cf573f3ba0bb830189d1325ce",
-   "parts": []
+   "sha256": "6b2887cbb785b27aada9c2a3ce455c4f4487baf9292b6ab217f5a8851d728114",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-6b2887cbb785b27a-0.gz",
+     "size": 101609
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level6",
    "size": 56840,
-   "sha256": "5431c3c55d3e2e19595cff22c1f83f936cdd41f4dd24bfddc3fb9c7abd52a2dd",
-   "parts": []
+   "sha256": "624b0b676f23e0132a5a71e134ce7a0eb710853620045abe8c87dd778fa5e405",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-624b0b676f23e013-0.gz",
+     "size": 10539
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level7",
    "size": 56856,
-   "sha256": "5f5d1726865d6bbad4fa691bc28829b6dbf8cb171da88e6588e7d96acab0357c",
-   "parts": []
+   "sha256": "e0b185a96be84972aefc3d84b090d6e09b15f17e585bb94fdf411d289d8e2e55",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-e0b185a96be84972-0.gz",
+     "size": 10542
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level8",
    "size": 56904,
-   "sha256": "a4a9445c14554c703340b3c0422083e9e450ce0b838f78626d860d7133c6be4e",
-   "parts": []
+   "sha256": "34357db85788e298fd89e55cf119248a4437aecf859c80ab8e23e55263cf597e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-34357db85788e298-0.gz",
+     "size": 10561
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/level9",
    "size": 60616,
-   "sha256": "101c5f22473eeae069ff6bf16218cde71e34fda441d9a5fab8d11168c00ed34f",
-   "parts": []
+   "sha256": "1ebc04a082cb0ef320f60d35bb16ff88f0d3cc82c80455c3c742769cc22398f4",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-1ebc04a082cb0ef3-0.gz",
+     "size": 8248
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/resources.assets",
    "size": 14376088,
-   "sha256": "aec4cf67a5dcb11608246fc13e72e96ff7ea69c7390674906905fe94d0b8dcd4",
-   "parts": []
+   "sha256": "6899b4c18d5a7972d17a725ff4826378f3dea89e93ece6088a80e29cdda5f1be",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-6899b4c18d5a7972-0.gz",
+     "size": 3280728
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/resources.assets.resS",
@@ -1236,8 +1356,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets0.assets",
    "size": 7920,
-   "sha256": "59e1969732269477265ba5fef33f58334e49391808a90b8afcef9209b8b78326",
-   "parts": []
+   "sha256": "c91d13456f3fa8ed4c558a4c9a0f353727f2de9a88c54b4dd102fcbacd8e595e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-c91d13456f3fa8ed-0.gz",
+     "size": 3691
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets0.assets.resS",
@@ -1248,8 +1373,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets1.assets",
    "size": 598552,
-   "sha256": "7529240a65c116124844fc1374fa732631e7c03e908203f4a2c281c681695972",
-   "parts": []
+   "sha256": "72779f4909e38e195f4f89ca98f68f91862a332be8a131d98f43da31e979580f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-72779f4909e38e19-0.gz",
+     "size": 293880
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets1.assets.resS",
@@ -1266,56 +1396,101 @@
   {
    "path": "Behind The Vault_Data/sharedassets10.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets11.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets12.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets13.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets14.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets15.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets16.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets17.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets2.assets",
    "size": 121904,
-   "sha256": "6589fcb6a401bfe249c7ea88ec939de94c9803ee54cd9ca6685292fff103cf4a",
-   "parts": []
+   "sha256": "75ccfd6a1eb8a77445a17623b70fb2f2be0911e83f8d132321d9e17fcfef3f88",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-75ccfd6a1eb8a774-0.gz",
+     "size": 39501
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets2.assets.resS",
@@ -1332,8 +1507,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets3.assets",
    "size": 296144,
-   "sha256": "f094c41a28a8401882f7a63201c04b0eaf1c862851e0d217157b36dae9d1cee3",
-   "parts": []
+   "sha256": "f30406d0503dd8159dcf069bf6ccbd2d60637750fa9e5133d354a6655072e79c",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-f30406d0503dd815-0.gz",
+     "size": 77215
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets3.assets.resS",
@@ -1350,8 +1530,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets4.assets",
    "size": 35004,
-   "sha256": "b7eaf2afc5e8e9156fb498740f45c976db689ba695ad9c4cddefa7fe1512b8b0",
-   "parts": []
+   "sha256": "d715d9626ea7ed4b5d6c2c263e594dc3caaa8100303d71a4f69fae8288ccd763",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-d715d9626ea7ed4b-0.gz",
+     "size": 12476
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets4.assets.resS",
@@ -1368,8 +1553,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets5.assets",
    "size": 49360,
-   "sha256": "c70526c5984232edcaf776ff58154297fa48fb6b69a133c4410f031e7d80b0ad",
-   "parts": []
+   "sha256": "460517cb144d07ffdac1a6b9a1a83cb1d2f977104d9c0db2ecba5f44faff3a5c",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-460517cb144d07ff-0.gz",
+     "size": 9614
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets5.assets.resS",
@@ -1386,8 +1576,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets6.assets",
    "size": 1488,
-   "sha256": "d5beddd91c13c5b7df9b1c6770fe621f69f7cd54a82480660da2ca6bc9dbf776",
-   "parts": []
+   "sha256": "9556ef3aba93611f691062de2c56c41348aa63a949733fef4539af617fac4908",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-9556ef3aba93611f-0.gz",
+     "size": 499
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets6.resource",
@@ -1398,14 +1593,24 @@
   {
    "path": "Behind The Vault_Data/sharedassets7.assets",
    "size": 1277,
-   "sha256": "d8cabf7bba391bddebe86b18319be36591b274aca84d9a425b9daa5f3029e03c",
-   "parts": []
+   "sha256": "017e7f23e9483893e187abb9ef9f9ae7c1eeabc0ebd21643c657b64ede2921bd",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-017e7f23e9483893-0.gz",
+     "size": 391
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets8.assets",
    "size": 1424,
-   "sha256": "e772c4abb208617c132b9fc037209801078f85c60ae59e331f2d48be28b05453",
-   "parts": []
+   "sha256": "62bcf6c825e65b32e4297052e258992ef2ce51fd9d70cb3521e1b097ef2181ce",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-62bcf6c825e65b32-0.gz",
+     "size": 468
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets8.resource",
@@ -1416,8 +1621,13 @@
   {
    "path": "Behind The Vault_Data/sharedassets9.assets",
    "size": 1844,
-   "sha256": "a7e77b93758aaac9942016b7b882cd16da72a0e4d54cef6dc19f51ec632b2055",
-   "parts": []
+   "sha256": "2340ce39224863e57e52e843e20d992eb2056b736a2bbb536a57793d8a85810f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/btv-2.1.2/btv-2.1.2-2340ce39224863e5-0.gz",
+     "size": 668
+    }
+   ]
   },
   {
    "path": "Behind The Vault_Data/sharedassets9.assets.resS",
