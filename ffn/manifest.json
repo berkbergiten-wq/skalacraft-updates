@@ -1,6 +1,6 @@
 {
  "game": "ffn",
- "version": "2.1.1",
+ "version": "2.1.2",
  "exe": "MahalledenArkadaslar.exe",
  "files": [
   {
@@ -18,8 +18,13 @@
   {
    "path": "MahalledenArkadaslar_Data/Managed/Assembly-CSharp.dll",
    "size": 857600,
-   "sha256": "e09632b04795c9cda847fde9ffda1a89d2ae1e8dc0c47a6733e7ef9718f9a9d8",
-   "parts": []
+   "sha256": "3ae2a30b9a2515c3562cb5cf269ab5b95515aa9495d1069810b62a77a649d82f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-3ae2a30b9a2515c3-0.gz",
+     "size": 354142
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/Managed/Mono.Security.dll",
@@ -203,9 +208,14 @@
   },
   {
    "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Authentication.PlayerAccounts.dll",
-   "size": 43008,
-   "sha256": "a334af318d25404f88231ce33d3026d7092020f324d13edc08d9006fc9046e22",
-   "parts": []
+   "size": 53248,
+   "sha256": "37bd17ffd287c664b5460f3bfa4eb54928488ed89e5b433b1cdd878d9fd74434",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-37bd17ffd287c664-0.gz",
+     "size": 23164
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Authentication.dll",
@@ -966,20 +976,35 @@
   {
    "path": "MahalledenArkadaslar_Data/boot.config",
    "size": 156,
-   "sha256": "8aee9d960aaa281c81f73a82c3c20ee3782bafd55354bdb8e1cbbc8729ba7dec",
-   "parts": []
+   "sha256": "3b77f488a1ed8fcf2c483ed730b8e3c6d0d51ca567922717b3451e933f387153",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-3b77f488a1ed8fcf-0.gz",
+     "size": 141
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/globalgamemanagers",
-   "size": 167812,
-   "sha256": "79b1dfdc70d72223c3976d0d4dca1e03e1972978a0b584ff4863cca6bc1c0115",
-   "parts": []
+   "size": 167860,
+   "sha256": "9b90b3697e7f2bfbf438fcb8f30409724694e1c143f6545ff64666a5b0e50eeb",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-9b90b3697e7f2bfb-0.gz",
+     "size": 68706
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/globalgamemanagers.assets",
-   "size": 371828,
-   "sha256": "bc3dbec20aa4b357e89958e10118354b52e4261f9e98a20f515a47b7d1ac9615",
-   "parts": []
+   "size": 372004,
+   "sha256": "5b96bb255fe65fde5f16ec0a816c34ed268cd83786d4647e777cd4adf5d4e9d4",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-5b96bb255fe65fde-0.gz",
+     "size": 57483
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/globalgamemanagers.assets.resS",
@@ -990,26 +1015,46 @@
   {
    "path": "MahalledenArkadaslar_Data/level0",
    "size": 1568,
-   "sha256": "e6c0cfe66468b7f392dd10359aa09a90eaed3bb92096f3246211751543344f41",
-   "parts": []
+   "sha256": "489f02b81e0102d669f5a077b48be054a4954eab36f13c56bc028accb828a3e0",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-489f02b81e0102d6-0.gz",
+     "size": 769
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/level1",
    "size": 1200,
-   "sha256": "fb8464fe442e24916f77bf2798a323451ff5a4a911f1b88ce39855654ea335f7",
-   "parts": []
+   "sha256": "4e671f15aeab82204f6d0ceb7ed527c4d2e3995b2ee04ab1fe4af03cdc62ae45",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-4e671f15aeab8220-0.gz",
+     "size": 614
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/level2",
    "size": 236352,
-   "sha256": "a4a139f423ef07af21c918127804e2ae8a143e6ed0c562c2be574f056959cbab",
-   "parts": []
+   "sha256": "842964499b6a7f4e0f73c07aba4b7ad5361995a4e2440f0180dde664799477a0",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-842964499b6a7f4e-0.gz",
+     "size": 29572
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/level3",
    "size": 289456,
-   "sha256": "c827789937337d60264e0bce6e42e8e33034e6eca914d58f809bf56cb1ad048f",
-   "parts": []
+   "sha256": "08bef2358f4de3c725166aa1307cbe2f9950472208437ac5dfbe121b5fff1f4c",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-08bef2358f4de3c7-0.gz",
+     "size": 38869
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/level4",
@@ -1038,8 +1083,13 @@
   {
    "path": "MahalledenArkadaslar_Data/resources.assets",
    "size": 148533700,
-   "sha256": "2b6cb93b23b87827ca0cdc1bcb14cac0051e7541b4806d20960b1aa4bf7fd999",
-   "parts": []
+   "sha256": "cbd64c625ecd3d3b583c3ce0ff8cf9df907ea7618bb66e36dfebc847ffed9b82",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-cbd64c625ecd3d3b-0.gz",
+     "size": 75633887
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/resources.assets.resS",
@@ -1056,8 +1106,13 @@
   {
    "path": "MahalledenArkadaslar_Data/sharedassets0.assets",
    "size": 7920,
-   "sha256": "ffc019750524d81275d644d0ca69db09e4e8a795cf612a6c1b7e16d68517a193",
-   "parts": []
+   "sha256": "051406d8a0a0c011ec35c7080e19aa7d37bd1868cff243253e442bc1125c6c09",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-051406d8a0a0c011-0.gz",
+     "size": 3702
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/sharedassets0.assets.resS",
@@ -1068,14 +1123,24 @@
   {
    "path": "MahalledenArkadaslar_Data/sharedassets1.assets",
    "size": 361,
-   "sha256": "0ebe96345463e333e1ecd97172a8da7a72cafaa3f189f08f3865d1f90be72f91",
-   "parts": []
+   "sha256": "47914ea9ff662472d3c31bcb5a999fcb9a809df52bbec1de98c0609987bcf463",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-47914ea9ff662472-0.gz",
+     "size": 186
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/sharedassets2.assets",
    "size": 16220484,
-   "sha256": "37e5f75bef07c1ba7c14c484a05effccbe3dfad0cf57230bfb797a4f9d3a07b2",
-   "parts": []
+   "sha256": "eae617f2f1689fa2f84c034725e2bb9999122347682a2a530e032fff78429920",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-eae617f2f1689fa2-0.gz",
+     "size": 9718520
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/sharedassets2.assets.resS",
@@ -1086,8 +1151,13 @@
   {
    "path": "MahalledenArkadaslar_Data/sharedassets3.assets",
    "size": 21823700,
-   "sha256": "222d3b4b7a1c6955d09b86a6b44ec9c74a189a3840653361827dc482cf1a0dd3",
-   "parts": []
+   "sha256": "7cdf1679dcf30343fbe7d7aa49ea9518df0c86d87a85cf222649fc7ec64fa4ae",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/ffn-2.1.2/ffn-2.1.2-7cdf1679dcf30343-0.gz",
+     "size": 14244029
+    }
+   ]
   },
   {
    "path": "MahalledenArkadaslar_Data/sharedassets3.assets.resS",
