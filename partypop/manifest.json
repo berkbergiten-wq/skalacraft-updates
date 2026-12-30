@@ -1,6 +1,6 @@
 {
  "game": "partypop",
- "version": "3.0.1",
+ "version": "3.0.2",
  "exe": "",
  "files": [
   {
@@ -418,24 +418,24 @@
    "parts": []
   },
   {
-   "path": "client/assets/index-Br8y9-Ap.js",
-   "size": 556702,
-   "sha256": "afc56ec9cb0c8410de709deec3013a203f98c06474297979765e1c3130ffd680",
+   "path": "client/assets/index-DTe7lqly.css",
+   "size": 266312,
+   "sha256": "bc12126a5ad6704d0ca9a816d7a6c200f1f5ff11b6cb62271d0e0ec603a8a5b2",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-afc56ec9cb0c8410-0.gz",
-     "size": 143105
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-bc12126a5ad6704d-0.gz",
+     "size": 39268
     }
    ]
   },
   {
-   "path": "client/assets/index-CH5mkCqh.css",
-   "size": 266457,
-   "sha256": "9aa211804aab0c09b1cf9cdd82fd95e3ce67fcbbb2f592e531ec1ce0681565be",
+   "path": "client/assets/index-se8XZWWA.js",
+   "size": 556756,
+   "sha256": "5178bada94f89f29a88b94c1a2db1812e4325413a63d130475f58fadd41c4202",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-9aa211804aab0c09-0.gz",
-     "size": 39268
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-5178bada94f89f29-0.gz",
+     "size": 143125
     }
    ]
   },
@@ -18183,11 +18183,11 @@
   {
    "path": "client/index.html",
    "size": 1704,
-   "sha256": "3d73971058df7bc6156aa2c854dec228f4cc404b0627b298b5f21a744099c123",
+   "sha256": "a234f4447e456d109833fcd399dac8834818ff0a55b0aaa5e8de685966a3b56c",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-3d73971058df7bc6-0.gz",
-     "size": 898
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-a234f4447e456d10-0.gz",
+     "size": 900
     }
    ]
   },
@@ -18199,9 +18199,14 @@
   },
   {
    "path": "client/intro/index.html",
-   "size": 7674,
-   "sha256": "ffc8d0a67cf9e3421b92f6b2bd96200949b941ab8a8aadbdc9185ebd807e2264",
-   "parts": []
+   "size": 8438,
+   "sha256": "f40e78e73aa4ff8ef36f69deafb4ee36f7907ab6fdff8299aa82058b8b8ba919",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-f40e78e73aa4ff8e-0.gz",
+     "size": 3399
+    }
+   ]
   },
   {
    "path": "client/intro/intro.mp4",
@@ -18234,23 +18239,23 @@
   },
   {
    "path": "main.js",
-   "size": 7594,
-   "sha256": "af4213fbd4f6b26f2a28c67de35d71cc52f6d3f773b0a19c55b28b6e96e57fad",
+   "size": 7183,
+   "sha256": "d1529b441c52657103d95041f40588883c817e217c5ef17a346d54813c2f1e0a",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-af4213fbd4f6b26f-0.gz",
-     "size": 3238
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-d1529b441c526571-0.gz",
+     "size": 3050
     }
    ]
   },
   {
    "path": "node_modules/.package-lock.json",
    "size": 41350,
-   "sha256": "4f6314fc8a27cf996e838e145097744883f3b4319cf489c4366a9cc2dbf1fe7a",
+   "sha256": "7ed644af5d8ea59c31ded15bba65969e7c52f5e0595e26ce3286831406f255d2",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-4f6314fc8a27cf99-0.gz",
-     "size": 9864
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-7ed644af5d8ea59c-0.gz",
+     "size": 9863
     }
    ]
   },
@@ -25379,10 +25384,10 @@
   {
    "path": "package.json",
    "size": 231,
-   "sha256": "a63270752eea13996e2503be55503a456e431341a5bb8e6f2db18cdb9fa95bec",
+   "sha256": "1cfc95023cfb89c55b63b5fb0257160a59c6baa0de3204ce0a58e19e792131f9",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-a63270752eea1399-0.gz",
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-1cfc95023cfb89c5-0.gz",
      "size": 163
     }
    ]
@@ -25626,12 +25631,12 @@
   },
   {
    "path": "updater.js",
-   "size": 7341,
-   "sha256": "c3f1ff3b606a888a88dcf785bd3590af2c1d957c6d17a82b30dc18b9e92ff964",
+   "size": 7353,
+   "sha256": "3fc534f0f24ce14cc70cec01e14cfbab5739398d00d465b9fcc78116372cec5a",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.1/partypop-3.0.1-c3f1ff3b606a888a-0.gz",
-     "size": 2829
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-3.0.2/partypop-3.0.2-3fc534f0f24ce14c-0.gz",
+     "size": 2837
     }
    ]
   }
