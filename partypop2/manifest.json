@@ -1,19 +1,29 @@
 {
  "game": "partypop2",
- "version": "2.1.1",
+ "version": "3.0.1",
  "exe": "",
  "files": [
   {
-   "path": "client/assets/index-Bt0bdpzL.css",
-   "size": 310231,
-   "sha256": "3f6e7c148a7e0d67cdddd7bf124aaae3aaef4e4d68fdaa694d534a1809a58931",
-   "parts": []
+   "path": "client/assets/index-DgE58pgZ.js",
+   "size": 433064,
+   "sha256": "abd764fd5b72454aad7e42a223fa1d694520b4b2ad30584f780d6895bebb4b58",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-abd764fd5b72454a-0.gz",
+     "size": 126210
+    }
+   ]
   },
   {
-   "path": "client/assets/index-CnsZfx9o.js",
-   "size": 611158,
-   "sha256": "487bd8713db420270c044ab9550b5912bd25608566c050f550b3aa3d980b9901",
-   "parts": []
+   "path": "client/assets/index-WcxtNZxC.css",
+   "size": 213074,
+   "sha256": "9bcb28a151e2ac2ad8f7cef40dcf5acc50641cda3d3dd189aefbaf11a41ceca6",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-9bcb28a151e2ac2a-0.gz",
+     "size": 36767
+    }
+   ]
   },
   {
    "path": "client/assets/kostebek/eller-yukari-logo.png",
@@ -6562,105 +6572,20 @@
    "parts": []
   },
   {
-   "path": "client/assets/partypop/home/QR_info.png",
-   "size": 153796,
-   "sha256": "182beb9b2516b7d1862a77a9f34b8d33d55e1be5e24c52c91ffdb42387aa0f5b",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-icimizdeki-hain-v2.png",
-   "size": 2293589,
-   "sha256": "846f3f9405beb672e68f3286ec4ffd646f1f2b22d9df20fcf52516d7b532b2f6",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-icimizdeki-hain-v3.jpg",
-   "size": 162299,
-   "sha256": "e8faa104b6653c321246104fe222526c00278a0d4953315efc7fe6ee3c3788b5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-icimizdeki-hain.png",
-   "size": 1351324,
-   "sha256": "c0af084c40e42cf6fd2d3578c804bbac52a6aeb6fd994a8ac54eb7a2c4f97192",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-kostebek-v2.png",
-   "size": 2791700,
-   "sha256": "7eb39f2a046364623e6415e87836e77d5adf31cb0b20f27ad8564d7e804de8fd",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-kostebek-v3.jpg",
-   "size": 198193,
-   "sha256": "313ba06cc7b8cd48ed39b4722474c7d9be2ed9cc7529d981fb9f8dcbc03b5c5a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-kostebek.png",
-   "size": 1830673,
-   "sha256": "0710def4352d35d7208f72cec08207c76769831143e575de40b59107a9cbe5d3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-trivia-v2.png",
-   "size": 2341526,
-   "sha256": "c62411394e80bc123deec323907de669e9065a6c94204714c9c0fc1453de8789",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-trivia-v3.jpg",
-   "size": 178265,
-   "sha256": "a74e48ad2cb49612b0e23e902c923c5e444e32fe8ba1ba42781026359e49e71b",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-trivia.png",
-   "size": 1584934,
-   "sha256": "8d7acc0f1b3f7dc6ed1e644fd339bbd861a80cc402956a8730c2c4b58b3fe2ab",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-yalan-makinesi-v2.png",
-   "size": 2047120,
-   "sha256": "90351bbabf1e01e1ebdc07e2e86585bd46880408eec27c61d28490b04dabdf10",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-yalan-makinesi-v3.jpg",
-   "size": 212267,
-   "sha256": "62eb2c3026fc4a5c0632e460ba05027be9a2e1c82eb0dafe5c4bdb07febee28e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/card-yalan-makinesi.png",
-   "size": 1329093,
-   "sha256": "e2ca01ab25dd9784944106d315218f60c940cd10042c19f71210ba5eaf0ebdf7",
-   "parts": []
+   "path": "client/assets/partypop/home/cikis-yap-button.png",
+   "size": 383721,
+   "sha256": "c9cfe1fe0f844570c1da58d6b234a1ea977fdaa4c2073b5864969f732e4d2622",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-c9cfe1fe0f844570-0.gz",
+     "size": 382891
+    }
+   ]
   },
   {
    "path": "client/assets/partypop/home/home-bg.png",
    "size": 2001173,
    "sha256": "5e89fde6836909df8e6d81a2c4e48f20157508e876e7c4d006d26996ffe6b071",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/icimizdeki-hain-logo.png",
-   "size": 36237,
-   "sha256": "aadb97ede820ef6625f828d89ad031fb7715123f4633f9128bff062e5121dcdd",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/join-qr.png",
-   "size": 4377,
-   "sha256": "5553f24d71d1f1555c0eea859c7379df3c88066cf19b43bc846d40b2e6cf5b77",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/kostebek-logo.png",
-   "size": 81411,
-   "sha256": "d45a5f0cca3a2e1078d68d3fdf93fba017540d156ac6927cd1e8b88ab8c1d4ba",
    "parts": []
   },
   {
@@ -6673,30 +6598,6 @@
    "path": "client/assets/partypop/home/oda-olustur-button.png",
    "size": 381972,
    "sha256": "56acba03b67805360739f6fcc21458b87f6355c5a03fb27ca788686b8754d220",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/partypop-logo.png",
-   "size": 1157822,
-   "sha256": "c95b12b20ad8b45b421c72b364c4dd80f3f79cf1b54058be9ad32b3b3611be1e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/start-button.png",
-   "size": 224586,
-   "sha256": "540857af068c247fc6c66224a80cee00f9f95934172c0e095a3a6ad8e325e63a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/trivia-logo.png",
-   "size": 20354,
-   "sha256": "c5c0ddb484f4b483d2a4e8693bd871b8d798a92134198c118ebeb5df1b5e4f08",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop/home/yalan-makinesi-logo.png",
-   "size": 33197,
-   "sha256": "f470d639324dceab1902eb56f92616a8e0ca19439b5fa8ed39350d4323c91302",
    "parts": []
   },
   {
@@ -6940,6 +6841,182 @@
    "parts": []
   },
   {
+   "path": "client/assets/partypop2/sahne/ana-menu.png",
+   "size": 19740,
+   "sha256": "93f087fd3a5e443e34d32d6b79d60c4ba70c7220814890f9378385823c740f3d",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-93f087fd3a5e443e-0.gz",
+     "size": 19358
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/ayarlar.png",
+   "size": 14717,
+   "sha256": "e6e814eab5cfe01db34cac0762ce530d6982d7b551b17fcc6f0f9a9a20a30e78",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-e6e814eab5cfe01d-0.gz",
+     "size": 14319
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/baslat-aktif.png",
+   "size": 335876,
+   "sha256": "a14448f6066c52360fa88aac09c1c814a042f145f545b9f4259f3c0f54d4a4ca",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-a14448f6066c5236-0.gz",
+     "size": 335188
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/baslat-pasif.png",
+   "size": 300054,
+   "sha256": "24bfcb69a290f96e7576c028a59c766bacb0c05600f30bf8e6ddd2e273cbdc85",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-24bfcb69a290f96e-0.gz",
+     "size": 299560
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/gonder-aktif.png",
+   "size": 274600,
+   "sha256": "c3026c86543d95317bd7e5060137c4d69ebc7bfd72ec9b9347c8ad488a51c334",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-c3026c86543d9531-0.gz",
+     "size": 274116
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/gonder-pasif.png",
+   "size": 174382,
+   "sha256": "56bd3212a57e85a023be188ff140f28725e49242a61e41a0db483b3da0d93757",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-56bd3212a57e85a0-0.gz",
+     "size": 173940
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/hazir-tag.png",
+   "size": 19887,
+   "sha256": "ef6806d36dfb1232ee21d0b06f5b573d677a074461153208a10a2d70651b0069",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-ef6806d36dfb1232-0.gz",
+     "size": 19512
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/home.png",
+   "size": 19096,
+   "sha256": "305c5b83ced4c817e85f14ada67b3f60640549e46f1be166d2ceba2ea4e7a37f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-305c5b83ced4c817-0.gz",
+     "size": 18712
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/isikli-panel.png",
+   "size": 85482,
+   "sha256": "51ef0dcbb3a5125024dec8f2d509bbdb16e0903c86822a11264d5dac16733464",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-51ef0dcbb3a51250-0.gz",
+     "size": 85072
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/kazanan.png",
+   "size": 140351,
+   "sha256": "152e8cb86781d9cdf24fbbf7577cffc1d935f3e3b88f8d3e7496074eab774366",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-152e8cb86781d9cd-0.gz",
+     "size": 139915
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/left-arrow.png",
+   "size": 67784,
+   "sha256": "e2de59c77ed3e0e1f55af3eef83931be518a65d214e6f3adfd2beca990941238",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-e2de59c77ed3e0e1-0.gz",
+     "size": 67420
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/mobil-oyna-aktif.png",
+   "size": 263881,
+   "sha256": "42ec9c3d363ed71c6f68d7196bda2523990370af090e9db554c63232a29e0f7e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-42ec9c3d363ed71c-0.gz",
+     "size": 263426
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/mobil-oyna-pasif.png",
+   "size": 216200,
+   "sha256": "50645de3b46fcfc8650e5b33bd62514ad5484708f38245672d51bfe3355834ae",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-50645de3b46fcfc8-0.gz",
+     "size": 215718
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/oyuncular.png",
+   "size": 339241,
+   "sha256": "feaee01b8d068216f650b9086d7fb49446b1f6bb595eecdbdd6597ad9ad6ecd3",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-feaee01b8d068216-0.gz",
+     "size": 338651
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/right-arrow.png",
+   "size": 67517,
+   "sha256": "5ecf4e46adecb923048ee3dc25fbcaf7ed9037a7cff5beb04fee38a0791ea674",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-5ecf4e46adecb923-0.gz",
+     "size": 67138
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/settings.png",
+   "size": 19334,
+   "sha256": "19fdc61b9335b145e8d14dcf15d16a4c8125b64a9d2094753c1eb5be953b5914",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-19fdc61b9335b145-0.gz",
+     "size": 18932
+    }
+   ]
+  },
+  {
    "path": "client/assets/partypop2/sfx/applause.mp3",
    "size": 28465,
    "sha256": "192df75724c2abbfb67f3044332bc064bf87d189e71a1ec7ce5c65c462fa45c3",
@@ -7000,52 +7077,87 @@
    "parts": []
   },
   {
+   "path": "client/assets/partypop2/ui/green/ana-menu.png",
+   "size": 17512,
+   "sha256": "4e0588570c3854f034d0a953ccb07f8724b6fa588f71cf4a39f8deecac64c203",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-4e0588570c3854f0-0.gz",
+     "size": 17540
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/green/ayarlar.png",
+   "size": 12997,
+   "sha256": "f852d4f3b93b03aec408b2ddd84a0d1ec1c90a6fedec055602e30a5ec8cb1ccc",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-f852d4f3b93b03ae-0.gz",
+     "size": 13020
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/green/home.png",
+   "size": 17815,
+   "sha256": "fdbd357c0d7bc4acb1cb5da0c2e7fa0acadd913c419d7e27f883c6f0acd28a51",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-fdbd357c0d7bc4ac-0.gz",
+     "size": 17843
+    }
+   ]
+  },
+  {
    "path": "client/assets/partypop2/ui/green/isikli-panel.png",
    "size": 87687,
    "sha256": "1dc00bb91c44286577281b9a63a94d22b7dcec4ea20067c05ac4d41fda6ecb18",
    "parts": []
   },
   {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-ana-menu.png",
-   "size": 17512,
-   "sha256": "4e0588570c3854f034d0a953ccb07f8724b6fa588f71cf4a39f8deecac64c203",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-ayarlar.png",
-   "size": 12997,
-   "sha256": "f852d4f3b93b03aec408b2ddd84a0d1ec1c90a6fedec055602e30a5ec8cb1ccc",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-home.png",
-   "size": 17815,
-   "sha256": "fdbd357c0d7bc4acb1cb5da0c2e7fa0acadd913c419d7e27f883c6f0acd28a51",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-left-arrow.png",
+   "path": "client/assets/partypop2/ui/green/left-arrow.png",
    "size": 66873,
    "sha256": "ce6936cd21e518b634df14896f6e50efcde1a992c7d5e82c80b76680dd4de580",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-ce6936cd21e518b6-0.gz",
+     "size": 66855
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-oyuncular.png",
+   "path": "client/assets/partypop2/ui/green/oyuncular.png",
    "size": 316883,
    "sha256": "415f77791457126776a311d89ddfa5fbdb177500d9958a0fa2160a627c87c92c",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-415f777914571267-0.gz",
+     "size": 316555
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-right-arrow.png",
+   "path": "client/assets/partypop2/ui/green/right-arrow.png",
    "size": 65865,
    "sha256": "fd2684a33d7e8e5be87d247cac62b9e6fb354a2be21d7313ceccb4626a15666e",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-fd2684a33d7e8e5b-0.gz",
+     "size": 65905
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/green/yalan-makinesi-settings.png",
+   "path": "client/assets/partypop2/ui/green/settings.png",
    "size": 17095,
    "sha256": "ab76fd0bdd792f62dc5befa9333a4c9d4134143bf8e0155acbb03bf6ba478af2",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-ab76fd0bdd792f62-0.gz",
+     "size": 17118
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/ui/kostebek-green/kostebek-ana-menu.png",
@@ -7090,52 +7202,120 @@
    "parts": []
   },
   {
+   "path": "client/assets/partypop2/ui/pink/ana-menu.png",
+   "size": 17605,
+   "sha256": "8d7124cd6a6bb0fe65105e6722144a9c729124a06404e985b8d65fa0fd69fd19",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-8d7124cd6a6bb0fe-0.gz",
+     "size": 17633
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/pink/ayarlar.png",
+   "size": 13102,
+   "sha256": "05880c236d72178130377c556b6e40148de42c7576ac91904dde366e5a826748",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-05880c236d721781-0.gz",
+     "size": 13125
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/pink/home.png",
+   "size": 18085,
+   "sha256": "c36b0ecc375aaa89c2f85e9a41111c3d8d9f222c212d4d0ba1fe604d5f0057e9",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-c36b0ecc375aaa89-0.gz",
+     "size": 18113
+    }
+   ]
+  },
+  {
    "path": "client/assets/partypop2/ui/pink/isikli-panel.png",
    "size": 86191,
    "sha256": "6c6933d4aa32703a0addb618aa7c9ebe2193778db5763ec5d90d6096b5a53448",
    "parts": []
   },
   {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-ana-menu.png",
-   "size": 17605,
-   "sha256": "8d7124cd6a6bb0fe65105e6722144a9c729124a06404e985b8d65fa0fd69fd19",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-ayarlar.png",
-   "size": 13102,
-   "sha256": "05880c236d72178130377c556b6e40148de42c7576ac91904dde366e5a826748",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-home.png",
-   "size": 18085,
-   "sha256": "c36b0ecc375aaa89c2f85e9a41111c3d8d9f222c212d4d0ba1fe604d5f0057e9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-left-arrow.png",
+   "path": "client/assets/partypop2/ui/pink/left-arrow.png",
    "size": 67002,
    "sha256": "634b9606c3be157b3e61c71786502fcd81f61271ae956557302a417ee6a0a00b",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-634b9606c3be157b-0.gz",
+     "size": 66987
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-oyuncular.png",
+   "path": "client/assets/partypop2/ui/pink/oyuncular.png",
    "size": 319103,
    "sha256": "12618a38e6313ceb1867e0056ecbf88180ebb9d9cef04caf91fefd19837fafd4",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-12618a38e6313ceb-0.gz",
+     "size": 318835
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-right-arrow.png",
+   "path": "client/assets/partypop2/ui/pink/right-arrow.png",
    "size": 66107,
    "sha256": "bf1745a84536d28aa6c9f84b50f24fda299dff3fa8e34b037f0fb46934f68c88",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-bf1745a84536d28a-0.gz",
+     "size": 66134
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/pink/yalan-makinesi-settings.png",
+   "path": "client/assets/partypop2/ui/pink/settings.png",
    "size": 17015,
    "sha256": "1ec849aba9d618cbb424cd21a3a7b6e22174b0d3acbd7f9ebc5452609c0d274d",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-1ec849aba9d618cb-0.gz",
+     "size": 17043
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/red/ana-menu.png",
+   "size": 17281,
+   "sha256": "0130cd380bea475ba7482c08e46c9ff81a4ce2b9497d67f7332fa81b7df31a07",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-0130cd380bea475b-0.gz",
+     "size": 17309
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/red/ayarlar.png",
+   "size": 12752,
+   "sha256": "25e65ca8707629ccf06fb2b5e0bf74fc2a90fe222f8cccd5c5cc4ed1c6580878",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-25e65ca8707629cc-0.gz",
+     "size": 12775
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/ui/red/home.png",
+   "size": 17788,
+   "sha256": "6276ff2cfdab67e8d794a7f284ff382653da315d490abe243cd10372cbe877a2",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-6276ff2cfdab67e8-0.gz",
+     "size": 17816
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/ui/red/isikli-panel.png",
@@ -7144,46 +7324,48 @@
    "parts": []
   },
   {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-ana-menu.png",
-   "size": 17281,
-   "sha256": "0130cd380bea475ba7482c08e46c9ff81a4ce2b9497d67f7332fa81b7df31a07",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-ayarlar.png",
-   "size": 12752,
-   "sha256": "25e65ca8707629ccf06fb2b5e0bf74fc2a90fe222f8cccd5c5cc4ed1c6580878",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-home.png",
-   "size": 17788,
-   "sha256": "6276ff2cfdab67e8d794a7f284ff382653da315d490abe243cd10372cbe877a2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-left-arrow.png",
+   "path": "client/assets/partypop2/ui/red/left-arrow.png",
    "size": 66999,
    "sha256": "8731dd4cc64ebce79ac0b05744339d4f15753fd47ac3bc5351226579a73e0938",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-8731dd4cc64ebce7-0.gz",
+     "size": 66977
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-oyuncular.png",
+   "path": "client/assets/partypop2/ui/red/oyuncular.png",
    "size": 312949,
    "sha256": "86614006465162c3f667f06245aa9aea435bee8f41f4685519ee79f846aec59e",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-86614006465162c3-0.gz",
+     "size": 312628
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-right-arrow.png",
+   "path": "client/assets/partypop2/ui/red/right-arrow.png",
    "size": 66085,
    "sha256": "0759b3fb7fff216a7c84fc86b3de670e28183bfb6b4ad8febb9ae1d7bf79f73f",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-0759b3fb7fff216a-0.gz",
+     "size": 66100
+    }
+   ]
   },
   {
-   "path": "client/assets/partypop2/ui/red/yalan-makinesi-settings.png",
+   "path": "client/assets/partypop2/ui/red/settings.png",
    "size": 16088,
    "sha256": "700df1792af80ca7dbea457318a75f818e02d2e929330cfb48176b66b5cd1fee",
-   "parts": []
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-700df1792af80ca7-0.gz",
+     "size": 16095
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/voices/cark-cevir-1.mp3",
@@ -7936,1626 +8118,6 @@
    "parts": []
   },
   {
-   "path": "client/assets/yalanmakinesi/hazir-button.png",
-   "size": 176386,
-   "sha256": "477b331f9d142737cd3ad3e8918cdb7fcf93ae34657531242112e793142ce152",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/hazir-degil-button.png",
-   "size": 291193,
-   "sha256": "f3871a2512f413e55c31e34e2b8081320a6c21c99a1751e3ea2396062cd9624f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/hazir-tag.png",
-   "size": 19887,
-   "sha256": "ef6806d36dfb1232ee21d0b06f5b573d677a074461153208a10a2d70651b0069",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/kazanan.png",
-   "size": 140351,
-   "sha256": "152e8cb86781d9cdf24fbbf7577cffc1d935f3e3b88f8d3e7496074eab774366",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/mobil-oyna-aktif.png",
-   "size": 263881,
-   "sha256": "42ec9c3d363ed71c6f68d7196bda2523990370af090e9db554c63232a29e0f7e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/mobil-oyna-pasif.png",
-   "size": 216200,
-   "sha256": "50645de3b46fcfc8650e5b33bd62514ad5484708f38245672d51bfe3355834ae",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/partypop-logo.png",
-   "size": 508038,
-   "sha256": "8bc33d544bfebc2bbab5f13dce6f3c789add71316e4ce70a790966612b302097",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/correct.mp3",
-   "size": 6381,
-   "sha256": "d09abbceeff0bdba5a47f6fd4a1de679a2ff945d3addce016aea60b8bba63763",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/countdown-beep.mp3",
-   "size": 33453,
-   "sha256": "f479410b15acbd67129fc26ad579dd40b501d4a8e811a2fb6fed3ffc941a68ca",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/drumroll.mp3",
-   "size": 20589,
-   "sha256": "f19d705f67bb93d249c6d749c17eb123193dc1ea8f63f78a0c2f91dc30a29e50",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/fart.mp3",
-   "size": 10413,
-   "sha256": "0a3e569e365f80fc24eb8ed88b820b4700ed8cc79b1a257c97bdd107fa76c797",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/last10/last10-1.mp3",
-   "size": 10989,
-   "sha256": "f20b7af8b9e000f4ae33d96c6eff71160309372d565c43daa9236827d41d95bb",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/last10/last10-2.mp3",
-   "size": 22125,
-   "sha256": "5b4b69c5296e42ebf3036700e631cb927dd55baa5d2dcd096405c71098a1f1a9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/last10/last10-3.mp3",
-   "size": 17709,
-   "sha256": "300bb1fd6f3ed4f5faf4fae37cc5903f6e5a2595b2c09c711c5c622f7fc4ef91",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/pop.mp3",
-   "size": 1773,
-   "sha256": "e15696032024b9045c66cd57a1f7c166065a13643ed1ed87fb3b4ac3c9e4b1a4",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-1.mp3",
-   "size": 34413,
-   "sha256": "771c18745984aaa3d9ba56c14276cee8d2eaf5822040b68054fad9b35829ebf9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-2.mp3",
-   "size": 33645,
-   "sha256": "30fad3017322b97671c192c73a2c70e02c8e94580eba3ee03aea5924fab80d72",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-3.mp3",
-   "size": 42477,
-   "sha256": "5c0436534846da716f79887fedfc766066c5542888227c65a29e68d21da9d40c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-4.mp3",
-   "size": 30957,
-   "sha256": "4e74c11adadf3e694810e425b1ad0f035ac8dd4e0431b478a4a859cd68d425a5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-5.mp3",
-   "size": 41709,
-   "sha256": "8a3ddf21ca26eca87514c4e44e11a268f9c804ad3082cab038a890ea81172a70",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/question-intros/intro-6.mp3",
-   "size": 36141,
-   "sha256": "43455c021352adf08f71b209bb2b0d6628e42a55e5e1a75aebcdfa005f00a630",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-1.mp3",
-   "size": 71097,
-   "sha256": "92219c3d58bbd178db8f25698b6d91170243ca17d647e95684fa678dd8b05306",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-10.mp3",
-   "size": 71933,
-   "sha256": "f255257966a2a06c376f9fb3685d826a6a7d9d629e41e607cdbaafba361e8355",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-100.mp3",
-   "size": 48109,
-   "sha256": "de95193c718a457c8fb6c83214aa14e9f2fb4a311ed4aed8e798fdacd1bfbad6",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-101.mp3",
-   "size": 86352,
-   "sha256": "f7ca923cb6dcfb1c09431d766f32eee8c6226e3cbcbf2746a6163b20ffdecb12",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-102.mp3",
-   "size": 87815,
-   "sha256": "2195b07a7d476867e76e6827e539a5684e3095e845b6029cd74f2ec70ae774a1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-103.mp3",
-   "size": 58558,
-   "sha256": "36564a0426c0b6a80b650c3b3fc830fbd71cdc120a8d6a1e2986f93d475cf749",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-104.mp3",
-   "size": 70052,
-   "sha256": "76954823a20a8efc85e9ca5a8236b0b2d907fa77df8f76f1c79d001fe1b7f7c3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-105.mp3",
-   "size": 51870,
-   "sha256": "842419a859c2fd6d10753ec10c33b3cf9d36b6779090ff9b53385a84ace61342",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-106.mp3",
-   "size": 46646,
-   "sha256": "1b9b03871d0c175b9b8a3fad0a274bb305ee2e6efba4830eb71d032881061af0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-107.mp3",
-   "size": 60439,
-   "sha256": "84d36043f8f7f9192d94006202847cde39693cdd666b7ecbc4da0466182cdf9e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-108.mp3",
-   "size": 58558,
-   "sha256": "bd5dd91ef1be831f0acd00557e98a77a89e1ca877b9d9c9223244dae89ba16aa",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-109.mp3",
-   "size": 69634,
-   "sha256": "9c90cd2d416dccfe05f52b18ce9b4c1935acf0e892c3ba30c1d1eaa9feecd780",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-11.mp3",
-   "size": 55214,
-   "sha256": "1915a342db42a178f536cf5cb0547b05aca9fb4490c4b1b4de86d6e35e53896a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-110.mp3",
-   "size": 71097,
-   "sha256": "4f49f44837189ad666c9be73aeffa6f7194d87aba6ae34aead616452eda4d05d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-111.mp3",
-   "size": 71097,
-   "sha256": "029d850b96409fda24cce85ef6db256e7dc1c95659fc19b03d5a0a19d80835fb",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-112.mp3",
-   "size": 61484,
-   "sha256": "db7342c8a8d2707c3e3e42320e57d30c6a9ba92a1389ed87278399963c5fabf1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-113.mp3",
-   "size": 57304,
-   "sha256": "3dded1b074cf1f9c6409149d322561b2fe8cf7fcd755b803fdcea0967bae297a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-114.mp3",
-   "size": 57304,
-   "sha256": "6b994a7f5534392fef507538561a75a0e82f56f9c4713cbb3ba6ddd30999eaad",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-115.mp3",
-   "size": 62319,
-   "sha256": "41ced5e7ecd63cf29e79b5cef190920712d30dd2535bd6cd45046ceea7260ad7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-116.mp3",
-   "size": 50617,
-   "sha256": "cf506db81d8d701bd669b1dea21ff4eb9da36f76fcf669e1f0575fbeed7e16e4",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-117.mp3",
-   "size": 41839,
-   "sha256": "a4ba202a2521d144e071a65f11772854b9bb01674b34f6f57d08d37dccc608a1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-118.mp3",
-   "size": 61066,
-   "sha256": "467d5fe6b67179cc0f3dbd922b2c0fac3a4ea5d70bea72267ef74336748fcb2a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-119.mp3",
-   "size": 38496,
-   "sha256": "7d658093c93d42ce43d6544c1270a49cb6347360dd2fa1c4e83f8b86f07b2656",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-12.mp3",
-   "size": 59185,
-   "sha256": "76691fc2c1befdcb3a7b84a47608a83fa0c8f0b0f192a05f2342f6f4c5651eea",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-120.mp3",
-   "size": 44765,
-   "sha256": "8ee84c7cdafa9fabe53811ee442c2534af5183447763b60432a20486bab185e6",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-121.mp3",
-   "size": 52497,
-   "sha256": "e79fad4615f703d10a0696df93ea3739bbc5f0c80861e5aa65801589e0afdeb4",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-122.mp3",
-   "size": 45183,
-   "sha256": "6b6a7801ca2060352947d445682bd6dbc42094884a48d1502b317de6c28c2dd8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-123.mp3",
-   "size": 56259,
-   "sha256": "da2acdf514fb2fb83cef837da610b7b8b075ca6468d2522ad79f4939ef4ec88e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-124.mp3",
-   "size": 59185,
-   "sha256": "3529c12905be2c0463b9f40ad744b748005deabd214ae96f94610648beede5c1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-125.mp3",
-   "size": 43720,
-   "sha256": "79d1ca9713285b97235159144511ac23271ea4b7fc0ac63c32240205c97cb745",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-126.mp3",
-   "size": 55841,
-   "sha256": "f2777f33f71d33714544c6d334824afbe8ca3b7517e7c0cafc3695dc601f56fb",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-127.mp3",
-   "size": 44765,
-   "sha256": "ea296caff9ec9422eb7a6cd4e917f94db8bf5800f36826546e08a8a7f23789d0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-128.mp3",
-   "size": 48945,
-   "sha256": "235cbf106d60e266a8d034e666d55e9d9d6cc7aa8d67d85ea7dcbeab969cfb95",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-129.mp3",
-   "size": 50617,
-   "sha256": "e01f53b786a20f91d452e397bcf2af5c85e16c974332a9f10b42751de55603c1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-13.mp3",
-   "size": 53751,
-   "sha256": "afa47dbcc29ac345e1b108de5918a6f315a4e3c6462dd738e73b2220ea306ea4",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-130.mp3",
-   "size": 43929,
-   "sha256": "5d0a792bd032ef0b36737f7fe6387dd3f46db3b36f5a6ad35373d6cf91f09882",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-131.mp3",
-   "size": 41421,
-   "sha256": "3ee2e229e851f4d921e39287cf9631cdf8966066b5b4aebc2ee07ebf4effe9b0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-132.mp3",
-   "size": 53333,
-   "sha256": "85158b95b8695f864d6b27cbb264d44e03df43e93bcb1f8a864aa26f8c0687ea",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-133.mp3",
-   "size": 41421,
-   "sha256": "424098867b0fb21f7c6673c59f8736523ee88c1ce9231c6b114d6037fcb9ff80",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-134.mp3",
-   "size": 54796,
-   "sha256": "eb891b5c050f5be4f420edcfecb288b877cb2486c6703f5c31c83bf3176000a3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-135.mp3",
-   "size": 39541,
-   "sha256": "c709031efb0b5bc093e37053ab968cf8dec9ba826ca131badc32a40e820c2d9d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-136.mp3",
-   "size": 41839,
-   "sha256": "6616ecfc497e1b3b3f7d9c236d9eb3cc5f9cb3fb23836f454faaede339775898",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-137.mp3",
-   "size": 51453,
-   "sha256": "27924257ca19f1116ed465bfe0bfba0e7d19797b6f9a49f9dd56564ede2c2efa",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-138.mp3",
-   "size": 46646,
-   "sha256": "7e03c5faf23fcad5e08793a6e3ee2847a9ab3046a0f001792a662a992f517913",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-139.mp3",
-   "size": 63364,
-   "sha256": "90aaa6fb03452f4f12262aed5b11e6e9a8f395043b942525c6a16a3237e6e93c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-14.mp3",
-   "size": 63782,
-   "sha256": "9a1cc4601140ff1cfcf1e32341691f839f9c72f688fb31032a4bf0126329549a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-140.mp3",
-   "size": 52497,
-   "sha256": "abbb65af247b2b24b2c1962cc3dcc3b74b90d5bdd17f6508cefa38468486a963",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-141.mp3",
-   "size": 48527,
-   "sha256": "b0cdc01f8149fb3982cb607f9765695952d230ac8af0720b186e557306b87e47",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-142.mp3",
-   "size": 47273,
-   "sha256": "03898a4c82b2bbec32bf4eb6112060de597deb982db0b80466596af0f4d0eb50",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-143.mp3",
-   "size": 55841,
-   "sha256": "f0d19054d6bf46a88e02b10090c2134e99c121a0c66da8431a4138a554d0adb1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-144.mp3",
-   "size": 27002,
-   "sha256": "4cc25939c88ccca0b247465e30212533f2ec2cd678ec0d53d0a8c962d6ccc979",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-145.mp3",
-   "size": 25121,
-   "sha256": "6d86d70dede7d05c826b8b4fadbfcb9dd125a2db340f4e06c90f52262d5ddc52",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-146.mp3",
-   "size": 25121,
-   "sha256": "c5239baafd396c5266030132162f7448ede64403860e104e0abbce98e80f5554",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-147.mp3",
-   "size": 43720,
-   "sha256": "87747e3775d604106a8fef745dc1f74f6c9f2062983d1ccbd267914f479d0760",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-148.mp3",
-   "size": 37660,
-   "sha256": "ff08f1f9da6aa6bb2ce0714bd1a8fc78abafb32cec6804426b7e02138c683dd8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-149.mp3",
-   "size": 56259,
-   "sha256": "91b50a6219e50fad3325708236abb1f34d45f704fd09aa1528687730a0ec4d1c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-15.mp3",
-   "size": 57095,
-   "sha256": "ccd4773c862381fb64c7cc265f5e399548002c22e659b08c1d18bf3511257159",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-150.mp3",
-   "size": 52915,
-   "sha256": "ec8e957a970b9fd9163a636f9bc5b9548b3c2a52e706d0331d69afaa128926bf",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-151.mp3",
-   "size": 79038,
-   "sha256": "ba01dd1297e23bd014c5e48a2c3deea54e915f7ace49dee64caf3e2adbb5df35",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-152.mp3",
-   "size": 80501,
-   "sha256": "32884aed457ac8009e7b3f979b8555f3a862e69e345430fd5afbe2720fbd49e9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-153.mp3",
-   "size": 67126,
-   "sha256": "d24c6eb6fb6918fc96b1d3de74ba9807563377244a6e49fde5a795dcdd1007e2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-154.mp3",
-   "size": 83426,
-   "sha256": "5f723319cbda942a7afc911a83216f4b1db0f6bab37f21e99ae964836fcf1c8c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-155.mp3",
-   "size": 63364,
-   "sha256": "39fa0feab18361c96f875c8a2466e3ec7a92f816ebb7ab56a60508162af5c3d5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-156.mp3",
-   "size": 66708,
-   "sha256": "00e4320407f63269d6a137942877e8102ce380c36407d237204a7ea8e62384ec",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-157.mp3",
-   "size": 66290,
-   "sha256": "b88aa7143ea7eadc9f77eae024012709293934e895f12d194cd0a07701d943e8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-158.mp3",
-   "size": 62946,
-   "sha256": "be93e4c38e2351917034f3152feb193b48e06ce9cd638b627cefdc8541874327",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-159.mp3",
-   "size": 72350,
-   "sha256": "8d71f8d3216cf84faa8241ee1d5ba0d860719c9f6eb977c5779c0cc3802414f2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-16.mp3",
-   "size": 55841,
-   "sha256": "d1e24adce358638a8feb6cdf01184984c2c6011d01f0e334136ff62746470db7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-160.mp3",
-   "size": 70679,
-   "sha256": "06f44be7816b93b8318aaef438e431fed8b5dd377e78f5b63bcd29d41e60526f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-161.mp3",
-   "size": 74440,
-   "sha256": "28350b7bbb0bad425439e74ee0a96ab248116bb17f0629fcbd3f322ea181e7cc",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-162.mp3",
-   "size": 48109,
-   "sha256": "f502be0abf6c5ed440f05c1e989b3c3428d224fdc89ca380a072da2530e159a3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-163.mp3",
-   "size": 51035,
-   "sha256": "15fe9bc9415ba0d4ab86ddc8be82f4e8360d94bbd34eacb5182839d997806a42",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-164.mp3",
-   "size": 62528,
-   "sha256": "31da7ae672ff50bfa05cdb7d2228c6b3368cdd76087478102cba50835764c8ba",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-165.mp3",
-   "size": 47064,
-   "sha256": "03bd573f2f134d774f0cd9ad719230b6963e3c0951e82dc303ce7d10a89fe198",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-166.mp3",
-   "size": 71097,
-   "sha256": "d88e2a7c86799cbf55a4deeef1ad21c210bb8935efd75a652d65dc84706d39ef",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-167.mp3",
-   "size": 58976,
-   "sha256": "6c28c78ef36d01967f6a2919553b9e3eab21d5251677aa823ca74bd061a3007a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-168.mp3",
-   "size": 81546,
-   "sha256": "9f91752181ee01768c3d94df49caf246c3ebe1c3189b388d832fb73d61e648f8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-169.mp3",
-   "size": 48527,
-   "sha256": "4f40a5e3d52277f5bed084572702dd0fe70034dcd2fe5eedb872386c394d5379",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-17.mp3",
-   "size": 47273,
-   "sha256": "1ce5aa54f60b1368219944befcd86453ac2cc75ce6e96a3ecb70ba277d80b0d5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-170.mp3",
-   "size": 49572,
-   "sha256": "7df73355c2cbffe8b84536652b2650bbd3052c267001738e69694898cac5bd3e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-171.mp3",
-   "size": 55841,
-   "sha256": "b6bd0c8d5c3249aee2e75e5ba84dc37ee020e479de8c869402c7b8396d40cf52",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-172.mp3",
-   "size": 51870,
-   "sha256": "3be20f661d6f924a17c6061666dcee7298178965a9afbaa4a48f9d1c1dbf224c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-173.mp3",
-   "size": 57095,
-   "sha256": "ab6e4cb33dd6b364ddab44bf54e86d7c6909d4707d59ae39e33abc6c85c91efd",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-174.mp3",
-   "size": 43720,
-   "sha256": "b8e68595d124200187c0bc5d2d3769304771e861ea83d3cd1b952603d01950a0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-175.mp3",
-   "size": 53333,
-   "sha256": "17052742bc32931ef713d8c87256fe9fa3f5133ab45cb6887179571ee942e258",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-176.mp3",
-   "size": 56677,
-   "sha256": "e2b996183fedc2a2fe94d28804cb1f18b78fefda6c0a3738cc465a95a7bb997f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-177.mp3",
-   "size": 52288,
-   "sha256": "7280c4923a92fb07ad62db8db744ac85159ddafed38a71080e34cbeb2cfd1da0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-178.mp3",
-   "size": 62528,
-   "sha256": "a41a24220de91da24d1a8e5978de265777f9461055431814fa759d9d957ddc30",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-179.mp3",
-   "size": 47691,
-   "sha256": "fcb136eecff947940a5c5a7ec6b85843545a897d261c6fa1dd9ceb35ed420832",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-18.mp3",
-   "size": 80710,
-   "sha256": "30cfb9215c9c7fcab1bc0c2e30414a9daa3d5127115c4ee95dfa2fb4c713125d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-180.mp3",
-   "size": 49154,
-   "sha256": "2e4c5d592928f504367294820cb2d825bc107d299e264533f3a272564c0f90ba",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-181.mp3",
-   "size": 44765,
-   "sha256": "52767c02c25c974105906d1a4ca741261862252277c0a46e256fce122c51fdd9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-182.mp3",
-   "size": 43302,
-   "sha256": "7e516546af04b73a498e765d6c98de4c15614387b30ddfa7248694cea8655344",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-183.mp3",
-   "size": 59603,
-   "sha256": "fcd679474b4dcde9f30fac4be5110bc9ccba53d26b40739d36dd234a1738beb8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-184.mp3",
-   "size": 58558,
-   "sha256": "0479528e181a3970c99e28d7a8f26f616601c9a6da8e54982e7f1edad3674af8",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-185.mp3",
-   "size": 66290,
-   "sha256": "312057b077afcb171719a525850a680f7bc7bdd7140abc72f0fb502aa7f0f962",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-186.mp3",
-   "size": 44765,
-   "sha256": "dbb2f3e5f5c6ddfab183baecab4d4d4929eecac79119b8e81f879e81a79dacfe",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-187.mp3",
-   "size": 49572,
-   "sha256": "2fa312c907de7d0797af2973590504eaa772ca29dd709ff09c8c83c0ef514ea2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-188.mp3",
-   "size": 41004,
-   "sha256": "bfb97d926eaa39339728d0b5312818e6f30f53244ba0a3e2e65dddd40fae0111",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-189.mp3",
-   "size": 45183,
-   "sha256": "9a6e6765d19601855d215c96df1e3fa2f9eeaf9da9739237e7a91ebeb20aae99",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-19.mp3",
-   "size": 52915,
-   "sha256": "4119e555145203e21be91578c5e9cd10be272e088d4efe1c70bf54af094d6a74",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-190.mp3",
-   "size": 42466,
-   "sha256": "328fb98aeffbc769546e94091413df36f8ed7cc3362ec96121dff82c087a3d6e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-191.mp3",
-   "size": 48527,
-   "sha256": "dfb03a8fe585b1c3c41725bd751b1c8f57116e6a54eaf06579bc34e4bb4d7d87",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-192.mp3",
-   "size": 47064,
-   "sha256": "1487ed75a9249b5877cb40f79992375ebcad54301e04376fba92332e639a9cfd",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-193.mp3",
-   "size": 43929,
-   "sha256": "025d15b35d351834b9d52afb44b0223a222ad64ab76e8171695e9a47d6054106",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-194.mp3",
-   "size": 55214,
-   "sha256": "474565fe21fee74a3c0288ab8d31d72ce591d79c072bcca3cb6d5bb7545d7bb0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-195.mp3",
-   "size": 39959,
-   "sha256": "020c3c25bfe62619fde012110260ea932fba41d03b62a55f15804cc2ac904e74",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-196.mp3",
-   "size": 41004,
-   "sha256": "8deed9e1b383b19d01b31b4413ee23d258308a4013ee3d604331ff8dd22856ab",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-197.mp3",
-   "size": 50408,
-   "sha256": "0f38e61ed05f84e0f34ca0725ff971203ce82c884f0656f17cdc7797021a55de",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-198.mp3",
-   "size": 65663,
-   "sha256": "e6c4f2eacb2417948c5e619ef33815e43781c2c50f166a3b8aa2dd9ae9fb2d3f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-199.mp3",
-   "size": 54378,
-   "sha256": "b58378ebedc358672d692154eeac7cb2deeef1ca94a32d83efa3001b141616d5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-2.mp3",
-   "size": 52497,
-   "sha256": "f68a07888dfea9cbc58d03479a78fbb0ff4b6bc1652ef9e2e42820c37f5814c2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-20.mp3",
-   "size": 47273,
-   "sha256": "90611c748e47f1e347a581fe68693cd55fda36653a332a37a9d59c160d24a767",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-200.mp3",
-   "size": 56677,
-   "sha256": "0e518c86c5e1889a886130e04591cab7a552c97640a6558a4abe37508e784b7c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-21.mp3",
-   "size": 54796,
-   "sha256": "8497fff24295797c4ef091e7317d1248aefc47f5b01ebde6415a9efcc59f1ad7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-22.mp3",
-   "size": 53960,
-   "sha256": "79f469d26f6d1ab2569350d979c5437780301fb859b3c027477f020657a6dc47",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-23.mp3",
-   "size": 55841,
-   "sha256": "ce7b4c2ed39c5d9cae98c5c58a6000cfbe63fcb1bdea5739ade37049ce796b0b",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-24.mp3",
-   "size": 68171,
-   "sha256": "a894750678b30e08737d15670f6765368eef16d097f3967f148ee2be2d18cd5c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-25.mp3",
-   "size": 57304,
-   "sha256": "dcae09f6ea1f455a29c3f9379bebf11c32de3cab5934812b1ce9250cb67d8ab7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-26.mp3",
-   "size": 57304,
-   "sha256": "88499f7b0a1890bbbd85ad268f5b251385996467d473401ea1e53cd22c04c281",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-27.mp3",
-   "size": 53751,
-   "sha256": "a3e2f48536f7de76da9a24c3c80a7ff05326c9d282c21bb335a74035d3c9bc7f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-28.mp3",
-   "size": 48527,
-   "sha256": "99f950368c70d2177b271540ae56056f81c4a4c020e96f2a949746707d8721f1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-29.mp3",
-   "size": 51035,
-   "sha256": "cbf23c22d894d041c479178a9975d23baf1b117c43524bbf24bcda69b8b95fd3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-3.mp3",
-   "size": 54378,
-   "sha256": "2c3f309d0c73be0700d80a2cbf5ff65097e284b129ade97469056bd8836beaa2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-30.mp3",
-   "size": 55214,
-   "sha256": "4b202f70aa54b1cc963d4a8de838aa1ab4fc0e2b894b4e7a0649138c3e6afe0c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-31.mp3",
-   "size": 63991,
-   "sha256": "a31258176b881c1ef6a7aa2029b9c4437d063946f68c20abdb31922c646798d5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-32.mp3",
-   "size": 48527,
-   "sha256": "45ce3184344a216afcd90b5f717a78fe77686c0392552a8ef1f17699475ce859",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-33.mp3",
-   "size": 52288,
-   "sha256": "edefae98df4eabe3d11bcc13f4fb0d12d8129a042986120e73972045be7a6247",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-34.mp3",
-   "size": 56677,
-   "sha256": "148421cb0d1b45b29cf85c12aec4c18961d46bfb87e447bd2a231d8c5b310a2e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-35.mp3",
-   "size": 51870,
-   "sha256": "520ca1e8278793f78f59c0c83db93b4120e2dddee6cb4428bba540d56ae14565",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-36.mp3",
-   "size": 49990,
-   "sha256": "e1ef8016382214d8225c00562df5ac9068ce322ba30bc78f2a2bc32bbfd15fcf",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-37.mp3",
-   "size": 90532,
-   "sha256": "bc95b909fb4152d928a5ff2f5eda1e0edd684bd1fe7ee9887d3713b7a585d308",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-38.mp3",
-   "size": 54796,
-   "sha256": "a3d9fe2b2d03bf183dfe7d0e9cb67fa63569f436f115410f7a3971d1ff18caef",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-39.mp3",
-   "size": 46228,
-   "sha256": "133a99682b4f65ea21c193357440707ba98f429699a8aa71919d0403303fc272",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-4.mp3",
-   "size": 58558,
-   "sha256": "8835b150579e3ee97f696ce2ed22278c39bc90c02289bbc38010516b098f5fa5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-40.mp3",
-   "size": 65872,
-   "sha256": "f1dfefbddfd9f95adfabe0232b7843f5502f2ba1e02eb1883520a997ec6a5fab",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-41.mp3",
-   "size": 64827,
-   "sha256": "eea26392f7393d4897482e74f1c5598d275b427c81c16be34fdc742f0da9bd5e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-42.mp3",
-   "size": 47064,
-   "sha256": "c6ef3564eca722461d50864d5c07c2c21202ade702ca596c7731e0ad12d1b160",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-43.mp3",
-   "size": 53333,
-   "sha256": "dacf199dc8aba73a3b9f91871010b423ee966c9b46d0999389653eda5ea56b04",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-44.mp3",
-   "size": 62319,
-   "sha256": "d52cd12268b1c0aa1b7ee64c790a8b6170000c43779e3d2af0152407a7abb7c2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-45.mp3",
-   "size": 47064,
-   "sha256": "f4e0e0cd34bf4ef5eceaeee37411d8e4876a19a0c97559c0d9e1206f890504a7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-46.mp3",
-   "size": 61066,
-   "sha256": "0d6df193d037bdf44cb1c8d02c9093d8f2851c8707cdadc535dad999b814bd39",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-47.mp3",
-   "size": 53960,
-   "sha256": "f1552ad680fe42f21fc3a9c79ce1f4d5d5a7625669cffc35cd79f4b6f832e3cb",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-48.mp3",
-   "size": 49572,
-   "sha256": "f758c62e115de0f85ba428c3a055f9ab39ce39d5f93a4a9bab7a498c65a4295d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-49.mp3",
-   "size": 56259,
-   "sha256": "ef63b1955f4e0f998e08211665ac79b1d802cbd829bebe31ddadc79567cf38d3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-5.mp3",
-   "size": 57095,
-   "sha256": "3de11897c4914855a1d1d0150382181bc05342eba90228e222a776157def1edf",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-50.mp3",
-   "size": 63364,
-   "sha256": "6969f154035e487651c9161131e4a18d10f84f0367f43d81baec951f9b708e97",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-51.mp3",
-   "size": 62319,
-   "sha256": "952549afb7bee461ce07b1f76a30561d07d3fdad43eb334d782c1716ac7f5f3f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-52.mp3",
-   "size": 71933,
-   "sha256": "3e34e576619c3722a16d0fa960445041c3036ec11ec3005979de0b095ea0db3a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-53.mp3",
-   "size": 45183,
-   "sha256": "c9f069d2b99be086de98cab53dc9e74d208ea8f4d440690fd1b46022ccf40ad2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-54.mp3",
-   "size": 81964,
-   "sha256": "82196ae98e6e5fa2c6eefadc693c3c55a7d3dcbdd47c55ba0c0b2f18441f62be",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-55.mp3",
-   "size": 55632,
-   "sha256": "3e19669199b9397b4235c5db95a621a874128974cc51fb76f26c8b86f6fff0b5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-56.mp3",
-   "size": 57095,
-   "sha256": "376c5078f2d338e750063df7f019786f0961cf65c9c969429dd4250c0e311d3c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-57.mp3",
-   "size": 67335,
-   "sha256": "3bdd0cac5d71813e012bbc7c1bf5ff90c68b76345d2d6ed9294b22a543c3cb59",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-58.mp3",
-   "size": 59185,
-   "sha256": "be3a45998966df901b040d085efc2d258ff72459dbddaf8e1326b00679658f96",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-59.mp3",
-   "size": 51870,
-   "sha256": "8bec98b9a2ce9827595263465e3bf1e3006d5dcb06c3495d98c9cfa365d1d59a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-6.mp3",
-   "size": 78620,
-   "sha256": "7089b64df8258fbb95acc98443d23b5c9081189a5a308e73e2f8ff9182d92fa4",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-60.mp3",
-   "size": 84053,
-   "sha256": "a7b1fb2e113deb14f2a051e24f0a60d63123a04ec66662b8333d26071f33e4a1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-61.mp3",
-   "size": 49990,
-   "sha256": "b12a213ebcc10a775005be6e01def2b4d3facfa1cd9af463dceba4b30551c3dc",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-62.mp3",
-   "size": 58976,
-   "sha256": "c6238f84e7860889de2dddacbacbc07c41dd69e0726a253f5e0bfff026ee7862",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-63.mp3",
-   "size": 61484,
-   "sha256": "664318f1f0c77b0ed56320cddda9d6e13219796ce8a2649bbc24bdb572fb8402",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-64.mp3",
-   "size": 69216,
-   "sha256": "7097c08cbe41dd6d0eb13614e333e6857daa936f484dab94f144d4b433694772",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-65.mp3",
-   "size": 83426,
-   "sha256": "5a6c4fe58ad8eea46118600e6b3d7b28c8fb1f26a8feeda95bfd8dff32348b19",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-66.mp3",
-   "size": 61901,
-   "sha256": "7742944994d68c570d8fbcb923de3225a786ab5703a1dbbaf5b18ee3f022ec53",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-67.mp3",
-   "size": 66708,
-   "sha256": "ddf0895eb9fa727c0b587f6a7d6cfb8dbe7ca9a966ef16fdaae1df13d888cf40",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-68.mp3",
-   "size": 73395,
-   "sha256": "13dde4787cb11b877302fc02d6506b9bb604317a54ba7ef5360e2c96fac77326",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-69.mp3",
-   "size": 60021,
-   "sha256": "541842a7aeb30acd583450e1abe9cb9d2368d1724b80d9eea1fc4f159b02e354",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-7.mp3",
-   "size": 67753,
-   "sha256": "0d9ff8de64665bbd92b0b2c6087e012c6a485433401834ea0408d2c31b995c00",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-70.mp3",
-   "size": 56259,
-   "sha256": "b1afa648209b04b254b27efdf982ff28c23b25d149184699892db00462b5499e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-71.mp3",
-   "size": 59185,
-   "sha256": "6d888397cb4a0e997045ea0e6b45f94e4be5f2cf9f96c9d923f59a0bc375943f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-72.mp3",
-   "size": 58140,
-   "sha256": "937b5605296ced2bbace6e9fd4cfea9c0f1d6b37c444c0f940740eb4d2cc4b8a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-73.mp3",
-   "size": 55632,
-   "sha256": "464477bd1c9eca9534afdd6068f6c2eb0ed78e36ea57bd446179235ee7930f01",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-74.mp3",
-   "size": 71097,
-   "sha256": "689c9f6490828a6a9744bdbf1dfe6f2308e165d481ea8036b99b7ae5d1899c06",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-75.mp3",
-   "size": 62528,
-   "sha256": "ecc205b213821d0fd7be3688b898ee71e58f7b66ada653c111f2a8035df07360",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-76.mp3",
-   "size": 51870,
-   "sha256": "ebf6ef05d7ee18a4728a5a4bde2a230e030c72b959e3b7e2684ead3ae125815f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-77.mp3",
-   "size": 53333,
-   "sha256": "600ad7ac8c2c94b32be74e292419521c50a565da7e23ad00cd6f414cfb2022b3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-78.mp3",
-   "size": 50408,
-   "sha256": "6d2c37964c7535c192c8e3833617e421d1dad12b1a8683fd70321085559693de",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-79.mp3",
-   "size": 59603,
-   "sha256": "42bd749f3e64035c55742c8414dd1d0217ed3e0a0b382f5ebd17dac644e35fb2",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-8.mp3",
-   "size": 73395,
-   "sha256": "764a061b85f90a50d3f938b48cb8c42c16bd97fe723d865cde5a78a6a951f258",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-80.mp3",
-   "size": 64409,
-   "sha256": "25b46a02884f95768cbeba277f1075ad07e0e1a59548568fffb838b97d396fb0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-81.mp3",
-   "size": 43302,
-   "sha256": "6336d746f13cdae448bc11db5ee680cb87fbf96ae5101a53f1a724de90a0c6af",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-82.mp3",
-   "size": 82590,
-   "sha256": "e1295e8143d7ae58deb1acba06110795540428f25ab564949e5c30fd233d4327",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-83.mp3",
-   "size": 54378,
-   "sha256": "c7ee797d78a295ba976561bbc7ee3a3ad16186f308ee024037da9ea30fdd07cc",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-84.mp3",
-   "size": 55841,
-   "sha256": "820cf3f607dfdabe3757b2208d187fa2c912cb22bd51f21b2864db1dab29f9ae",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-85.mp3",
-   "size": 54378,
-   "sha256": "d46aadb44a8fdf93484df5640303c0979762b26268c289494eba74ec25860f73",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-86.mp3",
-   "size": 63991,
-   "sha256": "1dad6ded572529a92f66df240d4e0360e31ce368dace60a63c94ec9c25eda1fd",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-87.mp3",
-   "size": 53333,
-   "sha256": "4b4c9a347804ef2e91db6bfea5419b2182c12bc37d207b83ef776a0aad6d5de0",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-88.mp3",
-   "size": 67335,
-   "sha256": "b6516a4d294079aeaa4e68898ccb91d562d9d8cbdd897cbc8dc76df0e981bc19",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-89.mp3",
-   "size": 39959,
-   "sha256": "37e030094a01e255b8c246958dbd536ebfa88270fa277a99dc8f675d26f19f1a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-9.mp3",
-   "size": 72559,
-   "sha256": "187957948f44cc61d7f72994197eb24ffeaefc76e36315e3602c0461b4eaa031",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-90.mp3",
-   "size": 62946,
-   "sha256": "3614b8c1f690b03e75396c3ba99fd30a34fcde639fcba8a90e347888f186f81d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-91.mp3",
-   "size": 55632,
-   "sha256": "7dc48ffbf76bcbc8e5e438bdedaaedd567f89aff6d29a6a368b427a988767f6e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-92.mp3",
-   "size": 51870,
-   "sha256": "d6038cd12f043c45d8d06f8d96acc39679679e94bef0117195a449a1a4705c50",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-93.mp3",
-   "size": 73813,
-   "sha256": "12289bd5c8b6ccef83cb56a6976fa41e63cba1f9b9ec19239f7e27c509fab409",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-94.mp3",
-   "size": 58140,
-   "sha256": "4ee961bb3d3c11b65e61bdb675a4d4bc88aef8d779e6c81884d7b8f42663d9f7",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-95.mp3",
-   "size": 58140,
-   "sha256": "003a0e8b7c31f32806d03c895e3fa3bbfb93aa17d9b2eead4b0cdc895192f8f5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-96.mp3",
-   "size": 65663,
-   "sha256": "76ca84a4f06304450f943012ad20b1a2d950e288528a31c1f632e67acef6df23",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-97.mp3",
-   "size": 58976,
-   "sha256": "e7fc22f9683f37967c2229ce0100af383ea4a0909f2396dd898e1e146f189814",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-98.mp3",
-   "size": 58140,
-   "sha256": "ff8d11bff07a718ff2fb1d3835c2a958419c03068f43f448f86bc26c7ed0df57",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/questions/question-99.mp3",
-   "size": 52915,
-   "sha256": "018ad5194e0342a73d78c92da852b79aac662393ddcfa512f463bd4d89118fc9",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/start.mp3",
-   "size": 93741,
-   "sha256": "443a04a8a7b1a1029f290d413683c5dd8364fea2f8a29fc4593758edc175dc42",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/sure-bitti-sayac.mp3",
-   "size": 23277,
-   "sha256": "d744f8ff29216e19b7e9293605eff1ce3b789a70e608a3f6c21f88120256cf8a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/sure-bitti.mp3",
-   "size": 36909,
-   "sha256": "34e01c3a02812e56d50aecf9240680dce1f2dd72b29f7ef832182ddbedfd6849",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/theme-music.mp3",
-   "size": 6592304,
-   "sha256": "e7120505d012d0a8c5fd8f69143a695df671f41940fba0c8e8083982ce5c614f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/theme-music.normalized.mp3",
-   "size": 2636397,
-   "sha256": "8f8bea72d8714acc8639d31a27b849658f587d15a3a22f5fcb1527840702eb5e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/tur-sonuclari.mp3",
-   "size": 47064,
-   "sha256": "5e3d91206cbb7bcd887edd5b7b66fface41e85128573e49de3bf17952f695921",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/yalan-makinesi-theme.mp3",
-   "size": 5707695,
-   "sha256": "645341fdb403bf470be07c81c571a4679afcc35cb6a62edadd3aaa31a18cc38e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/sounds/yeni-tur-basliyor.mp3",
-   "size": 33898,
-   "sha256": "fab2d75b6e0ed1988bcf2743242f268b5d8385fefc67f9017676ee819fff281b",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-ana-menu.png",
-   "size": 19740,
-   "sha256": "93f087fd3a5e443e34d32d6b79d60c4ba70c7220814890f9378385823c740f3d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-ayarlar.png",
-   "size": 14717,
-   "sha256": "e6e814eab5cfe01db34cac0762ce530d6982d7b551b17fcc6f0f9a9a20a30e78",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-baslat-aktif.png",
-   "size": 335876,
-   "sha256": "a14448f6066c52360fa88aac09c1c814a042f145f545b9f4259f3c0f54d4a4ca",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-baslat-pasif.png",
-   "size": 300054,
-   "sha256": "24bfcb69a290f96e7576c028a59c766bacb0c05600f30bf8e6ddd2e273cbdc85",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-home.png",
-   "size": 19096,
-   "sha256": "305c5b83ced4c817e85f14ada67b3f60640549e46f1be166d2ceba2ea4e7a37f",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-isikli-panel.png",
-   "size": 85482,
-   "sha256": "51ef0dcbb3a5125024dec8f2d509bbdb16e0903c86822a11264d5dac16733464",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-left-arrow.png",
-   "size": 67784,
-   "sha256": "e2de59c77ed3e0e1f55af3eef83931be518a65d214e6f3adfd2beca990941238",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-lobby-bg.png",
-   "size": 1717528,
-   "sha256": "4834aba396ece071f7a7c9ef9937edc4ff7dce7bc4f1ab555b5463cbd1c9dd5c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-lobi-logo.png",
-   "size": 269138,
-   "sha256": "24aa1afc701cb3749d7646bc0ba17e2cf16abd4b2632caad1074258fb92a6e02",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-logo.png",
-   "size": 241679,
-   "sha256": "1021d3a0c4cd4165a101144ea569f4a5e0238e0e39c5cb5ecb3ba2f854a2e837",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-oyuncular.png",
-   "size": 339241,
-   "sha256": "feaee01b8d068216f650b9086d7fb49446b1f6bb595eecdbdd6597ad9ad6ecd3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-right-arrow.png",
-   "size": 67517,
-   "sha256": "5ecf4e46adecb923048ee3dc25fbcaf7ed9037a7cff5beb04fee38a0791ea674",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/yalan-makinesi-settings.png",
-   "size": 19334,
-   "sha256": "19fdc61b9335b145e8d14dcf15d16a4c8125b64a9d2094753c1eb5be953b5914",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-1-happy.png",
-   "size": 815218,
-   "sha256": "e2b9b0829559751e8706fce1af9fa752d7b1d5704c72eadc196d9a24cdeb043d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-1.png",
-   "size": 919289,
-   "sha256": "7723e7462994c17ff3e6fb6850e17c366567fbb88452154843421dc03709116d",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-10-happy.png",
-   "size": 855657,
-   "sha256": "667b3824285dfac89932a9f6aa2475484bf4db81e3202edcb4a7b9bdcf03bb49",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-10.png",
-   "size": 878196,
-   "sha256": "f8d7a671c8969739b4ef61919e9072d8492ae6e3d44b1d4bc21a259cbac906fa",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-11-happy.png",
-   "size": 1189435,
-   "sha256": "cb05101a86b4180890317543bd48430df3485fbfc879f13f0d52d98a52851272",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-11.png",
-   "size": 1022407,
-   "sha256": "724ecf3440e5af6d1b66504acbae0f7226162cc21c1688bd65dd3a0cb8b4abb6",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-12-happy.png",
-   "size": 1144062,
-   "sha256": "4236c077aa3b4bd6c9eaf47b59a1d4034dd139ac0b070011515851e8b121a5eb",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-12.png",
-   "size": 1076372,
-   "sha256": "e7cf88a51c4f71fd73aa00f8821ee097537884de4a9a4078e1c71d1a308acd75",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-13-happy.png",
-   "size": 1011134,
-   "sha256": "8beab0b5153c17252d48bf54d189f892b5ba936941c2c8658e143121f6c6c802",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-13.png",
-   "size": 982835,
-   "sha256": "243cbf16ffc68d1e69c64226fe896db8a95f2cc45c0eb0c77629cb7999c6eb83",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-2-happy.png",
-   "size": 883423,
-   "sha256": "1a5d2f5bfe5491b884952d17c3e301d758cfadd50d06450ce2d657012c7a3b2a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-2.png",
-   "size": 922686,
-   "sha256": "4038ac14365a90da3e24dc0a51a7cc6ada6c2529b7dce79cd4bddcf93c2d3245",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-3-happy.png",
-   "size": 808228,
-   "sha256": "351077e757877e0d3f97d1cc8e292bbd15c9da4fbaf7efd5922272f8ec17d1c3",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-3.png",
-   "size": 763303,
-   "sha256": "4a274bbee694341298c3fef02c80b3ae8f764f94f5e265e9b2db7b97f26eda6a",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-4-happy.png",
-   "size": 1036987,
-   "sha256": "4b92fa832fe801bf8cc75ba5285a67a64caa24c6b2c94446668f5d34f3212910",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-4.png",
-   "size": 943946,
-   "sha256": "0017b10f1285cc9ff707364452d20f4199dd81feed31710f203cba464254a507",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-5-happy.png",
-   "size": 1015392,
-   "sha256": "27159efd5bb0a2925b042f3c91c31c64a186af12ef8f426c30571293c196e56e",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-5.png",
-   "size": 1046103,
-   "sha256": "cfc5f5c635c9d700b7c3456b9c860fe67d2b647684ac358320df3f8901b5f4ce",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-6-happy.png",
-   "size": 1033317,
-   "sha256": "db44093b99b5f5dc86031136c69a85862ec40e2642ede27674618f995ca2385c",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-6.png",
-   "size": 1088847,
-   "sha256": "9f216850d5de682a5c530978c16431010748367433f70765d09b951c485901a1",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-7-happy.png",
-   "size": 1060741,
-   "sha256": "19d38f56b3f9424fdb70b75b6f3b45fbfa7d4a239a62503386ab75d1834ecab5",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-7.png",
-   "size": 1008979,
-   "sha256": "d928ccdb3aad3d7af6c11e70cc751ad33f1b87de5f79e9a62d8f5bd4ddee8011",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-8-happy.png",
-   "size": 970676,
-   "sha256": "72cefb8ef90252190f1a6de311d8e14c9d7becbb95357b2132cede957507ff11",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-8.png",
-   "size": 910905,
-   "sha256": "c015089e197f00fc73d61cde4ce4862c285b8f360daa9b71c7c7e75f32867f28",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-9-happy.png",
-   "size": 1046234,
-   "sha256": "1d846006ce6bd94daf248729704a4f26f834e1dbd0bc083fb02c2314b5acc1fe",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-avatars/ym-avatar-9.png",
-   "size": 921450,
-   "sha256": "5924231d031d348a2bc217ba3e1f430ae0a76904999083da2f7385e4aabbb198",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-gonder-aktif.png",
-   "size": 274600,
-   "sha256": "c3026c86543d95317bd7e5060137c4d69ebc7bfd72ec9b9347c8ad488a51c334",
-   "parts": []
-  },
-  {
-   "path": "client/assets/yalanmakinesi/ym-gonder-disable.png",
-   "size": 174382,
-   "sha256": "56bd3212a57e85a023be188ff140f28725e49242a61e41a0db483b3da0d93757",
-   "parts": []
-  },
-  {
    "path": "client/favicon.svg",
    "size": 9522,
    "sha256": "61bc9a161de58248288e6905425d7180f0624c2865007b97d763fdac12043a66",
@@ -9570,19 +8132,18 @@
   {
    "path": "client/index.html",
    "size": 1704,
-   "sha256": "11f49d26107494f5c12b1aa2d7d6f28d0ad5e2a085b08532225480001e6c74d8",
-   "parts": []
+   "sha256": "79a3466c71fa2f54e5076f1200b272ae071a5b06a3768102571719dc364d276e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-79a3466c71fa2f54-0.gz",
+     "size": 900
+    }
+   ]
   },
   {
    "path": "client/intro/cover-party-pop-2.jpg",
    "size": 313396,
    "sha256": "131e247c58ab297a5c0e9545fbc607152b7acae804b17967d600ee504855d379",
-   "parts": []
-  },
-  {
-   "path": "client/intro/cover-party-pop.jpg",
-   "size": 793545,
-   "sha256": "2e503a657663226c0aeae3378243b291f40942091fbfc567cb8d26728e03fc70",
    "parts": []
   },
   {
@@ -9605,9 +8166,14 @@
   },
   {
    "path": "edition.json",
-   "size": 188,
-   "sha256": "5dd7858e522e06753e56bd4fe93a2b3e336350606a0882d1da1fff87ea2dda00",
-   "parts": []
+   "size": 167,
+   "sha256": "4da16b609c3defda7f59b9eb47f7484dc933989cbffc61c8fb6955eac2396e1e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-4da16b609c3defda-0.gz",
+     "size": 147
+    }
+   ]
   },
   {
    "path": "icon.ico",
@@ -9617,15 +8183,25 @@
   },
   {
    "path": "main.js",
-   "size": 7371,
-   "sha256": "102fefc5d0cbd02617a0fa92a3ced3f5c1919510e6fafcdd5cb82f18b74bdc69",
-   "parts": []
+   "size": 7618,
+   "sha256": "d8e7a9d36c97879fae41094959a1f953777107d45bee0622714584ea5eaabc8b",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-d8e7a9d36c97879f-0.gz",
+     "size": 3251
+    }
+   ]
   },
   {
    "path": "node_modules/.package-lock.json",
    "size": 41352,
-   "sha256": "e87174a23842e37f9b5bf203bb616ea7fc6919ceb1e84a938a3380fab2d6669b",
-   "parts": []
+   "sha256": "4958fad6b9997d9557c14901be664134b4bfa92aafb03186f3625a0038a313b3",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-4958fad6b9997d95-0.gz",
+     "size": 9865
+    }
+   ]
   },
   {
    "path": "node_modules/@socket.io/component-emitter/LICENSE",
@@ -16752,8 +15328,13 @@
   {
    "path": "package.json",
    "size": 235,
-   "sha256": "e664a20e77c3ce792d0e2d417567663327a119f1d21c76058eb8a71e7c5d2ab4",
-   "parts": []
+   "sha256": "8fe0877b69ab2a83590b92c99fd6e1bd58e3557a9d62d067678e135acadc1e7e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-8fe0877b69ab2a83-0.gz",
+     "size": 165
+    }
+   ]
   },
   {
    "path": "server/.env",
@@ -16763,27 +15344,14 @@
   },
   {
    "path": "server/app.js",
-   "size": 4078,
-   "sha256": "aeb65c702ddbdbcc723d5dbd584680bd43775707a9c206af364c0e902da1360b",
-   "parts": []
-  },
-  {
-   "path": "server/data/yalanMakinesiQuestions.js",
-   "size": 40622,
-   "sha256": "da7bfbe16ae30ca4ba882468fde5914f8712e0a3c3ed10b684f454c8cfbeaf4a",
-   "parts": []
-  },
-  {
-   "path": "server/games/icimizdeki-hain/hainSettings.js",
-   "size": 753,
-   "sha256": "a29901bc5728233d8fc050d5c32257d95b03e2c9dd5d9c92d5ca515902ca7223",
-   "parts": []
-  },
-  {
-   "path": "server/games/icimizdeki-hain/registerHainEvents.js",
-   "size": 13530,
-   "sha256": "34c7e4c52a8043e893878b60cd0254d38b08f21d9a5f12428e77930ead591e3d",
-   "parts": []
+   "size": 3687,
+   "sha256": "26276ac045eb025c42c58cbd2506e24b3911ade29997ba675dc72bfec708bcce",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-26276ac045eb025c-0.gz",
+     "size": 1478
+    }
+   ]
   },
   {
    "path": "server/games/kostebek/kostebekCategories.js",
@@ -16811,9 +15379,14 @@
   },
   {
    "path": "server/games/kostebek/questions/kelimeAviQuestions.js",
-   "size": 12654,
-   "sha256": "2dd79fe3087055fcb28ddbde3223fb966b2f71943cf4015e67ba1f2027b11210",
-   "parts": []
+   "size": 12587,
+   "sha256": "e2b84390c7c4d24f61eb2d1c6667cbc036eda8849bb824f5b3f20af6d3aea7df",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-e2b84390c7c4d24f-0.gz",
+     "size": 2256
+    }
+   ]
   },
   {
    "path": "server/games/kostebek/questions/oSuratNeQuestions.js",
@@ -16888,64 +15461,15 @@
    "parts": []
   },
   {
-   "path": "server/games/trivia/matchesSoruCevapAnswer.js",
-   "size": 3129,
-   "sha256": "0a1a7e09c5b728089ccab7dfbfd48aa9d7059acf6de482f1f8ffd54a90a0bc9b",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/parseTurkishInteger.js",
-   "size": 1625,
-   "sha256": "4125b0d0da4bd2bff93ba46d4c698e5bc5297aa037e8f2d2e9d2af74ddd18a4c",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/questions/anagramSorular.js",
-   "size": 28529,
-   "sha256": "4e5971f5e1cc020eee09a84ba4fa64dc3ff23cd8fa52f94f1bf6f50f4483530a",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/questions/coktanSecmeliSorular.js",
-   "size": 93091,
-   "sha256": "6b1deec2accf4df39d5f6f808f8ca0fa43a16eba2347c5ff730dfb2fbf4a0cd8",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/questions/dogruYanlisSorular.js",
-   "size": 67008,
-   "sha256": "8707abe1c8f61ad1d01789a4f087adf472b5d8eda287970c2cd008060ec6031b",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/questions/soruCevapSorular.js",
-   "size": 60608,
-   "sha256": "7c061f2b2ac8c0accf53047a8a70659c99153b2394b290263fbba3ea30365cd5",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/registerTriviaEvents.js",
-   "size": 17214,
-   "sha256": "ec8034714a4f4736429089966d97894b8e579d9882daa0ed85958580158dcf3e",
-   "parts": []
-  },
-  {
-   "path": "server/games/trivia/triviaCategories.js",
-   "size": 686,
-   "sha256": "f303cc812bc43a2756ab776d77281536aa0720818051378f6b930d279ee5a17a",
-   "parts": []
-  },
-  {
-   "path": "server/games/yalan-makinesi/registerYalanMakinesiEvents.js",
-   "size": 11039,
-   "sha256": "ddd1a9530c5903c314c8ed7712448f46e38ac13fa60a9fb5a1d679ca0ce46e08",
-   "parts": []
-  },
-  {
    "path": "server/relayTunnel.js",
-   "size": 3230,
-   "sha256": "2b4415d5261d44d37a51ca7ced3f19a204199a495e7ba54fec387518ab62a610",
-   "parts": []
+   "size": 3303,
+   "sha256": "a50f8781d5fcb8ebb80d0f502c7a7ab3c8c6289553ff814a08d1f3f2d97f4516",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-a50f8781d5fcb8eb-0.gz",
+     "size": 1213
+    }
+   ]
   },
   {
    "path": "server/rooms/emitRoomUpdate.js",
@@ -16955,9 +15479,14 @@
   },
   {
    "path": "server/rooms/getSafeRoom.js",
-   "size": 5943,
-   "sha256": "95391959952e46e947fffad0d2d784d024613c3dd7c9eea9557e31708ba0667f",
-   "parts": []
+   "size": 4411,
+   "sha256": "b971535512ea4a133f26034b9f4b6b4675de8539d36cbaf125d177fdcc7e6141",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-b971535512ea4a13-0.gz",
+     "size": 1472
+    }
+   ]
   },
   {
    "path": "server/rooms/playerSessions.js",
@@ -16973,33 +15502,58 @@
   },
   {
    "path": "server/rooms/roomEvents.js",
-   "size": 12713,
-   "sha256": "9bc360c732be2ef83d4bc45ecfc51dc2045af606f0ff0c5658e1ed33f654bd3d",
-   "parts": []
+   "size": 9794,
+   "sha256": "a79ae23d23ef3b7de87cfd00a667807cbce79265529d7545e1104fda764a07d9",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-a79ae23d23ef3b7d-0.gz",
+     "size": 2716
+    }
+   ]
   },
   {
    "path": "server/rooms/timers.js",
-   "size": 1157,
-   "sha256": "2551f0b2998743b3fad87910d8d4057d033b12f2e3fe83b03a609e1cfee22ee9",
-   "parts": []
+   "size": 1037,
+   "sha256": "11366bdc5f9a84b80a2729d717132297190cf189e3cb5c3bdbcf1f302b4f4946",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-11366bdc5f9a84b8-0.gz",
+     "size": 513
+    }
+   ]
   },
   {
    "path": "server/rooms/updateRoomSettings.js",
-   "size": 3150,
-   "sha256": "86720f32632d1fa05d2dc43f16500b047386a73cd1a35028c50a60209646d131",
-   "parts": []
+   "size": 2126,
+   "sha256": "6f6bf11127d15650d6610572f1721cad3ad5138640f92899a0d440aeda35f5a8",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-6f6bf11127d15650-0.gz",
+     "size": 731
+    }
+   ]
   },
   {
    "path": "server/server.js",
-   "size": 611,
-   "sha256": "5170d5e1059811d7417f437ad662b1b4107c6d03b632a5b4b0b503f59cab890c",
-   "parts": []
+   "size": 476,
+   "sha256": "c40c6fe00afc29a6e63091a9c0dd80c907ab700b3eff3a5e65a771c01a443a16",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-c40c6fe00afc29a6-0.gz",
+     "size": 297
+    }
+   ]
   },
   {
    "path": "updater.js",
-   "size": 5690,
-   "sha256": "f9cd83803a5a13572110a3b5ff1efb30f2a4944de338f81a77abe12a203f1e46",
-   "parts": []
+   "size": 7343,
+   "sha256": "166743a3d6b5582e91a305357d33205e053c2cd96579e1dcb5cb15ff11f1bbf4",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.1/partypop2-3.0.1-166743a3d6b5582e-0.gz",
+     "size": 2831
+    }
+   ]
   }
  ]
 }
