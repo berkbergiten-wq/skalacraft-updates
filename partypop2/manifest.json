@@ -1,27 +1,27 @@
 {
  "game": "partypop2",
- "version": "3.0.2",
+ "version": "3.0.3",
  "exe": "",
  "files": [
   {
-   "path": "client/assets/index-BN1cwhkt.js",
-   "size": 435530,
-   "sha256": "9de8a53a232dff31dcfc9f215a6624ac0b51cb85e534542c26c337bc0b1e627b",
+   "path": "client/assets/index-DP4Vj16S.css",
+   "size": 214856,
+   "sha256": "5421de5164bb9c169e471ce0d24a582adf01719106109238e790496bb5a0309d",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.2/partypop2-3.0.2-9de8a53a232dff31-0.gz",
-     "size": 126759
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-5421de5164bb9c16-0.gz",
+     "size": 37115
     }
    ]
   },
   {
-   "path": "client/assets/index-DSIb6lb7.css",
-   "size": 213981,
-   "sha256": "7a034c677116dc588b8a0496a840cfca89b8bf331454b09f35c4846ec2916b23",
+   "path": "client/assets/index-DwdltMLQ.js",
+   "size": 436744,
+   "sha256": "0b51471736f85980fceaeaae3d27d9e172e74c949c495b7164ed15052729c488",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.2/partypop2-3.0.2-7a034c677116dc58-0.gz",
-     "size": 36912
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-0b51471736f85980-0.gz",
+     "size": 127172
     }
    ]
   },
@@ -6901,6 +6901,28 @@
    ]
   },
   {
+   "path": "client/assets/partypop2/sahne/hazir-button.png",
+   "size": 176386,
+   "sha256": "477b331f9d142737cd3ad3e8918cdb7fcf93ae34657531242112e793142ce152",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-477b331f9d142737-0.gz",
+     "size": 176021
+    }
+   ]
+  },
+  {
+   "path": "client/assets/partypop2/sahne/hazir-degil-button.png",
+   "size": 291193,
+   "sha256": "f3871a2512f413e55c31e34e2b8081320a6c21c99a1751e3ea2396062cd9624f",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-f3871a2512f413e5-0.gz",
+     "size": 290789
+    }
+   ]
+  },
+  {
    "path": "client/assets/partypop2/sahne/hazir-tag.png",
    "size": 19887,
    "sha256": "ef6806d36dfb1232ee21d0b06f5b573d677a074461153208a10a2d70651b0069",
@@ -7459,9 +7481,14 @@
   },
   {
    "path": "client/assets/partypop2/voices/cark-giris.mp3",
-   "size": 54378,
-   "sha256": "14c615afbf40db1b61b62e2c577f314daad0e4d4a217b05d8cc1f81a4734f98e",
-   "parts": []
+   "size": 59603,
+   "sha256": "58a26723c0bb861370b6855cdc773692f9316e09663171cc48f3ea236b897c63",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-58a26723c0bb8613-0.gz",
+     "size": 58509
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/voices/cark-harf-sec-2.mp3",
@@ -7489,15 +7516,25 @@
   },
   {
    "path": "client/assets/partypop2/voices/cark-iflas-2.mp3",
-   "size": 21359,
-   "sha256": "9cbcb93c073d7c59e17a5dc5b6291c1801a41bd8f5a5a221be9c4990fa8eca32",
-   "parts": []
+   "size": 24285,
+   "sha256": "305dde0f75420fddd5058c9b122e0f8819161f3420d56057e2ec23484b70d75e",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-305dde0f75420fdd-0.gz",
+     "size": 23574
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/voices/cark-iflas-3.mp3",
-   "size": 20941,
-   "sha256": "ff48e8ab53ba3318550b944fbbceba842b9c6462c663105dc3b1749d3306b592",
-   "parts": []
+   "size": 29092,
+   "sha256": "71f5059e31449b8dab223e8962c3b4ee575db68003e613dac1b647b0bce16dbe",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-71f5059e31449b8d-0.gz",
+     "size": 28289
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/voices/cark-iflas-4.mp3",
@@ -7507,9 +7544,14 @@
   },
   {
    "path": "client/assets/partypop2/voices/cark-iflas.mp3",
-   "size": 17598,
-   "sha256": "31901d172902ca360dfbfaa9f23a1d6c3d7020e58d725b2f2839772352d08414",
-   "parts": []
+   "size": 19897,
+   "sha256": "04c1c1fa0d0a41c90f73d02766a925dbcf37d1a54d9587af1007b1ff3c662112",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-04c1c1fa0d0a41c9-0.gz",
+     "size": 19182
+    }
+   ]
   },
   {
    "path": "client/assets/partypop2/voices/cark-pas-2.mp3",
@@ -8126,11 +8168,11 @@
   {
    "path": "client/index.html",
    "size": 1704,
-   "sha256": "6e17ccacd5cb33c941e4932e3df0f2efa4d3f6db397c883c0d1e39489b3df622",
+   "sha256": "6c359fb1a5399fff59d41b508537cafb53f680b5c4e829058f0b8114974f14ff",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.2/partypop2-3.0.2-6e17ccacd5cb33c9-0.gz",
-     "size": 898
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-6c359fb1a5399fff-0.gz",
+     "size": 900
     }
    ]
   },
@@ -8194,11 +8236,11 @@
   {
    "path": "node_modules/.package-lock.json",
    "size": 41352,
-   "sha256": "36960bd172a9a2ced7246395e298ab2ef90142e0358a147e9688e7f701b62bdb",
+   "sha256": "4ced9b2815119f09cd49eff43abbd1b29374b5511468494504c6d90a7a5a0eca",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.2/partypop2-3.0.2-36960bd172a9a2ce-0.gz",
-     "size": 9864
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-4ced9b2815119f09-0.gz",
+     "size": 9867
     }
    ]
   },
@@ -15327,11 +15369,11 @@
   {
    "path": "package.json",
    "size": 235,
-   "sha256": "14e04e9403fc3b143cc48ee5f5029db6df1303e6dff54eeab2f311086a10a30f",
+   "sha256": "f2a5ce8b5716ebf73aeb749785e688dc766227700c698ada71c6a36d73c41dcb",
    "parts": [
     {
-     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.2/partypop2-3.0.2-14e04e9403fc3b14-0.gz",
-     "size": 165
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-f2a5ce8b5716ebf7-0.gz",
+     "size": 167
     }
    ]
   },
@@ -15401,9 +15443,14 @@
   },
   {
    "path": "server/games/kostebek/registerKostebekEvents.js",
-   "size": 18725,
-   "sha256": "5cfb0f5d7178858e29c0dd4874f74629f89f3212e934a090ae3fa68857e25572",
-   "parts": []
+   "size": 18735,
+   "sha256": "027607efeecc2da5f8c5eb9a46cad1c36c7b7ab52550aeeef3232f5aa119416a",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-027607efeecc2da5-0.gz",
+     "size": 3624
+    }
+   ]
   },
   {
    "path": "server/games/kostebek/remote.js",
@@ -15437,9 +15484,14 @@
   },
   {
    "path": "server/games/party-pop-2/wheel.js",
-   "size": 10602,
-   "sha256": "2f6fbdcc5b68e1326f371b0b271ceea523b6ce357bec6ab915863291499c79d7",
-   "parts": []
+   "size": 10536,
+   "sha256": "c1737874d604debec16db3a23f676d264c72bb0854668f9b53af6a5b5834d592",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-c1737874d604debe-0.gz",
+     "size": 3401
+    }
+   ]
   },
   {
    "path": "server/games/party-pop-2/wheelPuzzles.js",
@@ -15449,9 +15501,14 @@
   },
   {
    "path": "server/games/party-pop-2/who.js",
-   "size": 8397,
-   "sha256": "788c6ee7bcb885511e0641b5c27dd6a4bd3933c287b5ca735b189c4e3c4d2f0f",
-   "parts": []
+   "size": 8404,
+   "sha256": "9bb95df813a16b4029253e49bd69ee853a1c9d92413f0a7179b738bd140cd566",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop2-3.0.3/partypop2-3.0.3-9bb95df813a16b40-0.gz",
+     "size": 2717
+    }
+   ]
   },
   {
    "path": "server/games/party-pop-2/whoQuestions.js",
