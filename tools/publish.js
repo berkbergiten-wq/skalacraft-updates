@@ -99,7 +99,7 @@ function compare(a, b) {
         const name = `${tag}-${sha.slice(0, 16)}-${i}.gz`;
         const target = path.join(work, name);
         const packed = await gzipSlice(full, start, Math.min(size, start + SLICE), target);
-        uploads.push(target);
+        if (!uploads.includes(target)) uploads.push(target); // aynı içerikli dosyalar tek parça paylaşır
         uploadBytes += packed;
         parts.push({ url: `https://github.com/${REPO}/releases/download/${tag}/${name}`, size: packed });
         if (size === 0) break;
@@ -116,7 +116,9 @@ function compare(a, b) {
 
   const gh = (...args) => execFileSync("gh", args, { stdio: "inherit" });
   if (uploads.length) {
-    gh("release", "create", tag, "--repo", REPO, "--title", tag, "--notes", `${game} ${version} güncelleme dosyaları`);
+    let exists = true; // yarıda kalmış bir yayın kaldığı yerden sürer
+    try { execFileSync("gh", ["release", "view", tag, "--repo", REPO], { stdio: "ignore" }); } catch { exists = false; }
+    if (!exists) gh("release", "create", tag, "--repo", REPO, "--title", tag, "--notes", `${game} ${version} güncelleme dosyaları`);
     for (let i = 0; i < uploads.length; i += 10) gh("release", "upload", tag, ...uploads.slice(i, i + 10), "--repo", REPO, "--clobber");
   }
   fs.mkdirSync(path.dirname(manifestFile), { recursive: true });
