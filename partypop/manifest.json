@@ -1,6 +1,6 @@
 {
  "game": "partypop",
- "version": "2.1.1",
+ "version": "2.1.2",
  "exe": "",
  "files": [
   {
@@ -418,16 +418,26 @@
    "parts": []
   },
   {
-   "path": "client/assets/index-Bt0bdpzL.css",
-   "size": 310231,
-   "sha256": "3f6e7c148a7e0d67cdddd7bf124aaae3aaef4e4d68fdaa694d534a1809a58931",
-   "parts": []
+   "path": "client/assets/index-BMVN8OHJ.js",
+   "size": 570531,
+   "sha256": "a52cdfc5daef8d47d97ccbda3d3595ba3a76db4525d8b1d43949f4e043f82a82",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-a52cdfc5daef8d47-0.gz",
+     "size": 147577
+    }
+   ]
   },
   {
-   "path": "client/assets/index-DfLykUKR.js",
-   "size": 566001,
-   "sha256": "92a41b91dd89ef336b4a55c0de44e311ce7de8bf23f3e3e2b5a97f5e7eba7699",
-   "parts": []
+   "path": "client/assets/index-C_3MXofk.css",
+   "size": 312855,
+   "sha256": "a7d5635d69fd45a53469f7d31bace50872e5116498fa5520c6865a0627aae9f0",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-a7d5635d69fd45a5-0.gz",
+     "size": 49442
+    }
+   ]
   },
   {
    "path": "client/assets/kostebek/eller-yukari-logo.png",
@@ -18162,8 +18172,13 @@
   {
    "path": "client/index.html",
    "size": 1704,
-   "sha256": "00ff9a6cf7e3422a35eb3702c56562b9ae699dddc6d0437ad57d54c0e18f8792",
-   "parts": []
+   "sha256": "b35fa59ee8acf426b1f8994fd1409491cd36f5b9cce8d7000bbe5878f29e320a",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-b35fa59ee8acf426-0.gz",
+     "size": 904
+    }
+   ]
   },
   {
    "path": "client/intro/cover-party-pop-2.jpg",
@@ -18209,15 +18224,25 @@
   },
   {
    "path": "main.js",
-   "size": 7371,
-   "sha256": "102fefc5d0cbd02617a0fa92a3ced3f5c1919510e6fafcdd5cb82f18b74bdc69",
-   "parts": []
+   "size": 7615,
+   "sha256": "229f6922591a4c9a9cc30ed9acfc5fd35b0b3f5bad6fc32f3c8955884f257b23",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-229f6922591a4c9a-0.gz",
+     "size": 3261
+    }
+   ]
   },
   {
    "path": "node_modules/.package-lock.json",
    "size": 41350,
-   "sha256": "576438b4bada8b97869bf63075b013e9e021ba5eedb926eaab2632110ea5c532",
-   "parts": []
+   "sha256": "3255415aac37a5267be92d5186fe50652380e98f3a16d5f1b0063ed2f932cdaa",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-3255415aac37a526-0.gz",
+     "size": 9862
+    }
+   ]
   },
   {
    "path": "node_modules/@socket.io/component-emitter/LICENSE",
@@ -25344,8 +25369,13 @@
   {
    "path": "package.json",
    "size": 231,
-   "sha256": "1a4d711b71ff4e55aaec9f5d3f675d0d8504b93027d360109f98b7b772757060",
-   "parts": []
+   "sha256": "e6b24545e40faf80446ff8166fe619e488a9a71ac0c694962a6d3beef6c0d834",
+   "parts": [
+    {
+     "url": "https://github.com/berkbergiten-wq/skalacraft-updates/releases/download/partypop-2.1.2/partypop-2.1.2-e6b24545e40faf80-0.gz",
+     "size": 162
+    }
+   ]
   },
   {
    "path": "server/.env",
