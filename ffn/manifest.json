@@ -1,0 +1,1261 @@
+{
+ "game": "ffn",
+ "version": "2.1.1",
+ "exe": "MahalledenArkadaslar.exe",
+ "files": [
+  {
+   "path": "D3D12/D3D12Core.dll",
+   "size": 4725304,
+   "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar.exe",
+   "size": 667136,
+   "sha256": "179dc654359e7b84a80550f459c128e94f9e897c6c413d85d048eb4b06b88832",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Assembly-CSharp.dll",
+   "size": 857600,
+   "sha256": "e09632b04795c9cda847fde9ffda1a89d2ae1e8dc0c47a6733e7ef9718f9a9d8",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Mono.Security.dll",
+   "size": 241152,
+   "sha256": "618009319dbf3ae374f9b5dc0d0522e1e1bdd172200c120a5471747b7991a584",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Newtonsoft.Json.dll",
+   "size": 691712,
+   "sha256": "a56146202232958f46bd6a28b5a7da166aea123ee0d646735a46e5c341dfbf1f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.ComponentModel.Composition.dll",
+   "size": 257024,
+   "sha256": "0c3e81771a5fe9657bea02887996de72606c3cb247e4fbe413f743f40e2af244",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Configuration.dll",
+   "size": 124928,
+   "sha256": "04907729e87a101e62d3a5c93cfa16688bee745d05440d6daa0c541964be27ab",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Core.dll",
+   "size": 1113088,
+   "sha256": "a5e7d47313da0eca0b92a901a30498f5e970916faf63b70b74dd62b09760ed72",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Data.DataSetExtensions.dll",
+   "size": 29696,
+   "sha256": "498f14c37d83f946a47a79e01de777e62f269ee9c3820f2026b59ab1c1b9222f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Data.dll",
+   "size": 2125312,
+   "sha256": "427478545ce66b632414ca838088ea073f250ed16b21c70005f48cb571350e47",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Drawing.dll",
+   "size": 489984,
+   "sha256": "e182e688223acedb8135227e8fbff17d5ed22f47f81141aa9cb96ef1ab9926fc",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.EnterpriseServices.dll",
+   "size": 44544,
+   "sha256": "84af394ad863e31407eb2b9555ca7e96a9f1966630f5d7f0eec54f0011f6babc",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.IO.Compression.FileSystem.dll",
+   "size": 18432,
+   "sha256": "2730d2a27f9362259a406ea14727e5f0a71bc21a6825be94f8623a84bd9f9c79",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.IO.Compression.dll",
+   "size": 114688,
+   "sha256": "80421a67b4162a5f1b4aad6a8327c6d1fb4b04dedd39dae14a770b812594fae2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Net.Http.dll",
+   "size": 122880,
+   "sha256": "3cd3ac19050d5031c13644cd87958ad8029b79ce16c7747faf3d0542e7fb45a3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Numerics.dll",
+   "size": 119296,
+   "sha256": "ac9224b32355a09f09b706cab568384f64cf8116825c5911cef1e13221c61c38",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Runtime.Serialization.dll",
+   "size": 934400,
+   "sha256": "1152ef687dbe39e0ccb6b9a68f6501004415a729072df29abab3bc7c66840217",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Runtime.dll",
+   "size": 12288,
+   "sha256": "e0a7334b7ba419aaab6bd3bb6992d693e689341a9178172c9bf99c2aa6a085bd",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Security.dll",
+   "size": 320000,
+   "sha256": "2101a4dd4475285f96b1ac3ba1715a52aa8067690709e675cc49a9eb8ed901a4",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.ServiceModel.Internals.dll",
+   "size": 215040,
+   "sha256": "888ec94a59c127854871b76afa49fdcefdf723c0f0b6fd78e87f73a8495b63b5",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Transactions.dll",
+   "size": 35328,
+   "sha256": "f65dbc257d26a361dcc01edd58bf3e542d186c8ee492a4f7a62b0dd7d59f7050",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Xml.Linq.dll",
+   "size": 136704,
+   "sha256": "4f5d6bf313cbf091e7bff83d07dd03ed93d0ecb3ddb025ae786aadd6b5f477fb",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.Xml.dll",
+   "size": 3160064,
+   "sha256": "79194220adfcf027a334c87b1adcc6d07b9660a4061e04b3d9500c10d30f7d49",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/System.dll",
+   "size": 2641920,
+   "sha256": "7019d6b6dbfa07cf30f62e7d3ccb969f70cbf001fd72112938ffb535c7f75d81",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Burst.Unsafe.dll",
+   "size": 5632,
+   "sha256": "9d9c1ff52411decbee5d9f0d1cd61ebeaa222077aa77a52101ea3debafae98e2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Burst.dll",
+   "size": 304640,
+   "sha256": "32c1c7174068e858f7f18e7cf86210c203ad3b8cb9859e0a8cd918cf67da7559",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll",
+   "size": 5120,
+   "sha256": "ff50383f807f9692e4913b97e47d86fefcb8faa33d6d48cd3e3fd6fc7ffb448d",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Collections.dll",
+   "size": 453632,
+   "sha256": "786686edb9dd6b33502d20df6191996e216157a697f4516f69d1afdd9a10d5db",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.InternalAPIEngineBridge.004.dll",
+   "size": 4608,
+   "sha256": "ec854267b85dbb2898bc0e0404d2c0024577043c69be9d63477a512d7282fd1e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Mathematics.dll",
+   "size": 752640,
+   "sha256": "679d1dbca20c478acc73fdd2211d47dea2c23e897bf2185cfb7e2f1586364cd3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Multiplayer.Center.Common.dll",
+   "size": 10752,
+   "sha256": "25b5a5bf6170eb14d58a624902fa77ac48d086e0bca6d35a898279d5da15e5fc",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Netcode.Runtime.dll",
+   "size": 635904,
+   "sha256": "9a9b728bcab62d0191abc59a59ada8a89e2720d901bc96664e9c0fe5bcec7a4c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Networking.Transport.dll",
+   "size": 242688,
+   "sha256": "9632f064e338eba5e2653f4e614b068ac4b0e940bfc60b80c2e555acb17fc6e4",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Authentication.PlayerAccounts.dll",
+   "size": 43008,
+   "sha256": "a334af318d25404f88231ce33d3026d7092020f324d13edc08d9006fc9046e22",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Authentication.dll",
+   "size": 144384,
+   "sha256": "d5e5b7423b462695321c2b337d5da9422eb40b2843122c546776ef9f8f63c69f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Analytics.dll",
+   "size": 5632,
+   "sha256": "0f33e4bac4bdde99ceec4e8c388d9ef9b572f5ce56ae540ca647b1eaa8be3922",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Components.dll",
+   "size": 10752,
+   "sha256": "c818520bc6bacdd22c17ed33f06e5d9d11596268f3a4fd2da79b32aa5c9a3a8f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Configuration.dll",
+   "size": 14848,
+   "sha256": "2aef88e292413da017c286ff083a407bd88a1373f51f3ec4c2c26823e3227681",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Device.dll",
+   "size": 8192,
+   "sha256": "40caf220c2292aac9f838e1882e7bb74f41b42cc5e255b15669217fdee60dccf",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Environments.Internal.dll",
+   "size": 5120,
+   "sha256": "c17ba04464433aa8f734f987e6577352c11d9e754e7aa28f6263f64a6f2d94fa",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Environments.dll",
+   "size": 5632,
+   "sha256": "e60f98a561002b48b8f0074fbea9044a3e87330280c4a4693e6b790016fd35d3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Internal.dll",
+   "size": 76288,
+   "sha256": "af0318734e66febe20ec565e55d1f4c0558022ba8312dfe669176c528dd6a99f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Networking.dll",
+   "size": 8192,
+   "sha256": "6c12ae9c3c25f2ad0dc97f7f740926351bbf5b2f8424f908476e2690b6df535a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Registration.dll",
+   "size": 18944,
+   "sha256": "d886d053c50b97beba9f86afe6336b9a2bbece9b14c36e40528539f9f1399c91",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Scheduler.dll",
+   "size": 12800,
+   "sha256": "0fe44cf0eda5da3fb5c9fb8e646b23a732b5acbb980b5fa075461c63529d278f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Telemetry.dll",
+   "size": 8704,
+   "sha256": "0b185a307bf985f59285e70d80e4982eff6ae36fd230893707c02449a6cf75d3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.Threading.dll",
+   "size": 7168,
+   "sha256": "2e9d4c8f37e51b83273456530cf606fc7d0009e4c2ef5f49d3276fda0d4f54f9",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Core.dll",
+   "size": 18944,
+   "sha256": "e56171aa3faa4b16ab98693b86962a24a0f1f140f02d17d055cd3f059851a4d7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Friends.Internal.Generated.dll",
+   "size": 88064,
+   "sha256": "eaf5700f1dd23901f9b1561c55113bb29e784ff38bdcc7c36e3be5bd27bee7e7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Friends.Internal.dll",
+   "size": 7168,
+   "sha256": "897a5c19ad6dd49e29ee6392b5b29049feb5612bccadd03dbc5df96399ed2b97",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Friends.dll",
+   "size": 73216,
+   "sha256": "ba4d2ef85e4a6d28c2c85a2605a8f6e1f57423f696e2a7d1e6d429edf59524f2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Multiplayer.dll",
+   "size": 729600,
+   "sha256": "050e30c277b035998cfa2064fc242c30a6a6f9b0976715dae52b898594160a71",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.QoS.dll",
+   "size": 137216,
+   "sha256": "2aa9325b6f1163e094eabf12f653766eefc104e712ef5444751066d58e4aa7f9",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Vivox.dll",
+   "size": 1615872,
+   "sha256": "6456f7d55c75b2be3b5239b392f70f47b30c950a316625469ddd3d326f670475",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.Services.Wire.Internal.dll",
+   "size": 61440,
+   "sha256": "c847757e039bc08da063e6bbce8f9148c3b96350f165abd1310b9ef2e2918206",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/Unity.TextMeshPro.dll",
+   "size": 445952,
+   "sha256": "74e19c72aa484b28511ad3804e2a66b2fc214cc67f7f3b8731cb58636907ec71",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AIModule.dll",
+   "size": 77224,
+   "sha256": "3f232fdf455982c8782db4bf8f105d4514e8be5de869253f2fbe86aad164cb4e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AMDModule.dll",
+   "size": 21928,
+   "sha256": "c972a8ce44bfd495a52e537d79028aa5bd9c5bfa47741802de94d4a36e9c5b26",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ARModule.dll",
+   "size": 25520,
+   "sha256": "86062a6b440878e789019af3ac6c2f93952be5ed8b02c906dd10fe9e5cffd603",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AccessibilityModule.dll",
+   "size": 51632,
+   "sha256": "e446c9738906b834d89f6c243f467a505d5e2e6afe7273e52abf2c7e6e07c1fc",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
+   "size": 124848,
+   "sha256": "193afa106a1bc18eb559de85687b1f31b59f751f345babb51161085e44ed9077",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AndroidJNIModule.dll",
+   "size": 121768,
+   "sha256": "8cd105596d3f8a8181fc7b3b4530b97821efaceef285a06cbac2ba612c9968c6",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AnimationModule.dll",
+   "size": 225192,
+   "sha256": "8a81a18f134c5e9d3e03b8d4b9b52789de26c9adfdc63d95ad9663a2b6b19bb8",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AssetBundleModule.dll",
+   "size": 41904,
+   "sha256": "8de7ff6c0bf00b3287eb14a9b330ba2c745482ce02da6ffae21d8f063de1d53e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.AudioModule.dll",
+   "size": 142760,
+   "sha256": "752d576d7f23cd1ac7856d7546897e188ab642eaf258aeebdd867ca2fe40d9c1",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ClothModule.dll",
+   "size": 36272,
+   "sha256": "bab3dc07e1ba3b99f50ec6894f3b397bac0d55e9fead8c42dfdfd7d500922d32",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ClusterInputModule.dll",
+   "size": 28080,
+   "sha256": "309e65daca9ff656d65a7f7632f256a011fdb44f538f7ddf1c1271adab78e015",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ClusterRendererModule.dll",
+   "size": 26544,
+   "sha256": "f460009272c0fa6f5f1d97bcb0bd3874cfba11829acd2f630adc458934103e2c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ContentLoadModule.dll",
+   "size": 32680,
+   "sha256": "c8024aa962aa10b0c6e67cac8a48ef88e2a18e014490167a2676ee6c03e15db2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.CoreModule.dll",
+   "size": 1983912,
+   "sha256": "d497b69f0baf52d2a2c86569af8e36d1f564e798b557fba1587a5ad1e57affb2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.CrashReportingModule.dll",
+   "size": 26536,
+   "sha256": "53565476538d15702b566bfec6f1f286432d38cffa4d1250a59cb63e8c7e9fb3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.DSPGraphModule.dll",
+   "size": 31656,
+   "sha256": "0948b937ad400b4536d0ff4e764b19ec637fa5e667f4eaffd29c4280a383b2df",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.DirectorModule.dll",
+   "size": 41896,
+   "sha256": "0f41461824311d50a3cd51158b728adacfd1d092ded43c4e9f43ab16a50d109a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.GIModule.dll",
+   "size": 24488,
+   "sha256": "49155b2ff64f50f9928ae6334bf45ee94438d446300602bb58e19d6243c7cbaf",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.GameCenterModule.dll",
+   "size": 46000,
+   "sha256": "013130dc77b3a79ae067894eaa0b344a9fb832c74075bbc4af74a801fc28e650",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
+   "size": 14256,
+   "sha256": "50408e5b3a625f354131801e1938bd579afec6abf0be457db335300a5d5b9758",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.GridModule.dll",
+   "size": 30640,
+   "sha256": "0d04c2ba703afa7f530a27b463155ed854b27a4bb56e228c2c4b674d3fe077dd",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
+   "size": 109488,
+   "sha256": "c45a2190cafea04a35f2ade17f34bacb154818307d9d8ca30634c6774af5f139",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.HierarchyModule.dll",
+   "size": 102320,
+   "sha256": "3ef6e9ab868b176ac62ccf0418425e731904c02d1714e5224ec5b44ac92eea65",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.HotReloadModule.dll",
+   "size": 24496,
+   "sha256": "62dbc83d6c53fe82bdc69da5f01a008dbaa570059eebecb258556f58f38b08e1",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.IMGUIModule.dll",
+   "size": 214448,
+   "sha256": "b148da74c1197e6bca13848f8e64b66f111294398dfb3a3a4d949f6e15d64380",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.IdentifiersModule.dll",
+   "size": 16816,
+   "sha256": "a2eae37a1dece656c9675c27ca66c456a06ebab5bae8a602c3762bf8b88e8af7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ImageConversionModule.dll",
+   "size": 31152,
+   "sha256": "7da8fef67702d2ac1982e39f35c890160f71fc6f42e05fd106dd7f7786ae0741",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.InputForUIModule.dll",
+   "size": 57768,
+   "sha256": "212ab1a1e767e1b751ebe1e8f8207922ec03b4c912e7f6a94b78160a00b7f511",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.InputLegacyModule.dll",
+   "size": 45480,
+   "sha256": "84bfab8d32e3297da5fdd668d3b9d35d309e6d3185be6933fd6377873f6979cd",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.InputModule.dll",
+   "size": 28072,
+   "sha256": "d36e072c1ba16a699c6c537b2021db1bf325c3aa3723e60613ff1efecf5ca117",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.InsightsModule.dll",
+   "size": 14248,
+   "sha256": "ef966684170e07ae7f33e749b4d0669f01bac45149c8b23a96413fa59320b84b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.JSONSerializeModule.dll",
+   "size": 27056,
+   "sha256": "350aa60e23f1cb598248b58abac2039cd50e5f165e63f331a3f929cad9dc8b9c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.LocalizationModule.dll",
+   "size": 27048,
+   "sha256": "af0ce6f3f02e9584b7d6c0d2e463025fb8b3e2e05a920dbd844a20e6d473d12d",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.MarshallingModule.dll",
+   "size": 83888,
+   "sha256": "2d2829de0ae802891b1543a03ebf62effebf5136f83b5ecda9efe5eeaf445c79",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.MultiplayerModule.dll",
+   "size": 17832,
+   "sha256": "1ffc7d94f9eaab458f73adddbe29360e3ba12c028d101c415c11baaeb48877ff",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.NVIDIAModule.dll",
+   "size": 40880,
+   "sha256": "617889dac1d67fb544dc15b4a032fb9e6ad98e7c41ee63ca8ce3e72084d838c0",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ParticleSystemModule.dll",
+   "size": 171952,
+   "sha256": "4e0789d8bcb317f93240338b04f86ee311e0bd95c5b267e69a6d47411f7bddae",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
+   "size": 25000,
+   "sha256": "b92743b7baa8e3b54a93eb8311200d507d67d89618ec416dd5b74165529c8d4f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.Physics2DModule.dll",
+   "size": 586672,
+   "sha256": "a205acd8ea198191029adb302ac2070d0e566c6e7a30cd48da74cf5989d04b5d",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
+   "size": 14248,
+   "sha256": "3e2251688a77956288b227dd5dd39039d91e31e63596fcd0148e2f575c34b719",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.PhysicsModule.dll",
+   "size": 183728,
+   "sha256": "2bf2ffe42f647500a181652f36640a37ef709b3a1a238bf3c52d65de89bd566e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.PropertiesModule.dll",
+   "size": 133544,
+   "sha256": "2553baf18965876f5689ff5aa4985258fcb271127dcaf167b8714fffd4ff7982",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.RenderAs2DModule.dll",
+   "size": 25520,
+   "sha256": "3028a83ee4f1fe319af5b8c1b25b84c7e2ed94c9609e56a2ee9635c0d452e0e8",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+   "size": 24488,
+   "sha256": "50ed59f8d98326ab7966dd74c43682fbdd4c68b676ddf8292401e3424e214dab",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
+   "size": 26024,
+   "sha256": "23e08c5e1a734cc971beaf24324346903dc87c258db38da7be351a5731204dd6",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ShaderRuntimeModule.dll",
+   "size": 25520,
+   "sha256": "4ca59fa4a1f3d2c5c39454e6e64b93da1f0a9047896b0568c6a7709ea9fcb55a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
+   "size": 24496,
+   "sha256": "a97ab3a694b930331c156e73ff6183eac0387439586404edf196025dd0b3878a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.SharedInternalsModule.dll",
+   "size": 37800,
+   "sha256": "c015778f52d2435f617d00ce6a3b32b1de2257c93c789b1ebc9ecf4914b7c003",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.SpriteMaskModule.dll",
+   "size": 28584,
+   "sha256": "fe55e91cddd6bfcf22b27b4f0dfc3545c0067bed346b988939796e99344e7694",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.SpriteShapeModule.dll",
+   "size": 32680,
+   "sha256": "e9263927fa833d088058cbdaddf125fd5a8388f1ccf0eeb268188564547ba72b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.StreamingModule.dll",
+   "size": 26032,
+   "sha256": "a85753cfcf2e1ec874f8154b1be8dceac45796fafebe4c1a59952a6ae9c5c386",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.SubstanceModule.dll",
+   "size": 29096,
+   "sha256": "1ac85d73f63be373411d09e1953e5a08cfcbec8e7203c9622c938c6c473fdd33",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.SubsystemsModule.dll",
+   "size": 41896,
+   "sha256": "d36342cc7dc9942cf5cb6cb15cba4d59a519ceab5f400b252b81459c73918e09",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TLSModule.dll",
+   "size": 32168,
+   "sha256": "6dc13396f65d99e8c9b7b26e7c62a59720cd1ce58212e5c0b13304480548ce91",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TerrainModule.dll",
+   "size": 133552,
+   "sha256": "03aca06e11f20d7f4a53f4f55d08a682883a9b068c246eb3b68caebf2ad97711",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
+   "size": 25512,
+   "sha256": "23e654b6a07548d6de4a5f45ed838643cd7b4de52fe2b5681b100ac458484722",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
+   "size": 81832,
+   "sha256": "08686be43105c53739848e10709e591c661e5aaa3691a432c7160544164bf9cb",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
+   "size": 334256,
+   "sha256": "957454e8ffacc797548aceafe61d4ab5705196f8ddbfe5b607bb8be0db7cb977",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TextRenderingModule.dll",
+   "size": 39344,
+   "sha256": "1fb43fd201a772d0c7e0bbd3496f3c67e857d9d3678e740b7454018219af232c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.TilemapModule.dll",
+   "size": 58792,
+   "sha256": "8ac8e6515fbe71207cc93cc52c9f3fc88f742b986d82cc7c10275fef6dfb3297",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UI.dll",
+   "size": 276480,
+   "sha256": "7da0d8447215ec9b24918093f8583e5871bdd2e26734898954cff4c95faf9f96",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UIElementsModule.dll",
+   "size": 2451368,
+   "sha256": "9564db5e3ed969e3bf806a17b2141f6bcb056d5952ba389a522f07796174a573",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UIModule.dll",
+   "size": 49584,
+   "sha256": "ede4d08066fe912e0025f16102d7ff7f77098dc3bae8f198e8b6267feb998983",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UmbraModule.dll",
+   "size": 24496,
+   "sha256": "49343d1cb283f373e412de6ecf8e164e71cabb2d0c4018078346813de38d46ed",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
+   "size": 35752,
+   "sha256": "762b31431f69b2e20047e45d33fec698fb6284190ff08e727f18df1861618163",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
+   "size": 60848,
+   "sha256": "c39f34eddaf3a1fe1874e3f48e79df82b89d793d6afed6900679e1817ecae1c2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityConnectModule.dll",
+   "size": 27568,
+   "sha256": "0a8459bd006a5a541bd0a5db6adf29fa15d5a79f7378a251ad5fef49f7f74fe4",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityConsentModule.dll",
+   "size": 16296,
+   "sha256": "793036e7d9da65e81795ed2f29027e19651c84be1a154e32c1d0c0e8ba81bd32",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityCurlModule.dll",
+   "size": 26032,
+   "sha256": "8ac20d6f9bd7869c09825559c4a785732e4e87d537b2c41792383742f5b42a91",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
+   "size": 28592,
+   "sha256": "a3ac983bbe20af6ffcf92c93211631ac14ebb387e9c8d38817a4228127a19a9e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
+   "size": 28080,
+   "sha256": "b2be95a45e2406d12907d978cab7e9c1545d74fad99341e88369e1c0c0a2f524",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
+   "size": 70064,
+   "sha256": "c25db01d90a4f9fed9c1165f03f5a035c174e40b3f287a60a01aa1416aad9e0c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
+   "size": 27560,
+   "sha256": "fe0149ad189b33ea45e87824f9e91ea7cbfad853bbcfd0e1dc478aba63c18194",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
+   "size": 36264,
+   "sha256": "ace542b6bbb1ea3fafd6b60f039996b9073ed68b3a45cb5760664e5fe9f7131e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VFXModule.dll",
+   "size": 78256,
+   "sha256": "2fa9fc1c938109ce9570ddfcd9820893754eb72687a31e5033561e546996019f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VRModule.dll",
+   "size": 31656,
+   "sha256": "3db91b9b8744ba5df7409d679def4aa54a57e7e567c7a19cb9f7a67992087794",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
+   "size": 253864,
+   "sha256": "643c2b0a6bf4423e153b24d7026aa93c217ddabc1880bb7a6e37cd64283543fd",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VehiclesModule.dll",
+   "size": 31656,
+   "sha256": "253ce9df0408c3527b77bfb22d56c341b2d2c0064c3bfaa8927e438bf60580a7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VideoModule.dll",
+   "size": 49072,
+   "sha256": "70fcfc91bd290006f78c710707a4375806bb12a3c67934afed105654aca53a2c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
+   "size": 42928,
+   "sha256": "34032b3d7ea573e98996e6645d79e94f9668472498edc8ac0fb16bb5153c015b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.WindModule.dll",
+   "size": 26536,
+   "sha256": "bdf7fef088059602a44bb8c0597e14e36fb11cd5744f9414f910ef26542252d5",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.XRModule.dll",
+   "size": 88496,
+   "sha256": "7008a21927bbb54bc83a378772d37fbc26115b26e3cb8eb4ad10cda91a7a739b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/UnityEngine.dll",
+   "size": 197544,
+   "sha256": "d1b98773bcd9d97c87a94521840c4cae8f1d0782297d9f3874296515c41c2d2c",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/glTFast.Documentation.Examples.dll",
+   "size": 31744,
+   "sha256": "b687345311a4ccfca128658979c37c4a68af330b740c6d768ae63d41384c198b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/glTFast.Export.dll",
+   "size": 94720,
+   "sha256": "4765a7364f784a478ed229796c04e95e8b683d2ee10e76a0a2b7cafd68b8c005",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/glTFast.Newtonsoft.dll",
+   "size": 18944,
+   "sha256": "a749dfe0b096f95bc49cab783c13d7af71f9e11e6fcb1560228e83afe1e9faf7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/glTFast.dll",
+   "size": 334336,
+   "sha256": "ab6b68a9c66fa08cd9c73002befe0e96a9c1c3eebe6c1881495281c4122c5d5e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/glTFast.dots.dll",
+   "size": 4096,
+   "sha256": "031b972524a30fd390ade186b62a140dbd6d498ecbed2332df7a4a7d7723bc56",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/mscorlib.dll",
+   "size": 4632064,
+   "sha256": "6c76e06e6d44cf0f39bf59e6a90770968b70093ad4c1572dfbc5e46e431c5fbf",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/netstandard.dll",
+   "size": 90112,
+   "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/unity-websocket-sharp.dll",
+   "size": 224768,
+   "sha256": "f219d0dda32cdc685a6bb6692a8dc04bb30bda78716a0d589a2be269cc51d18d",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Managed/websocket-sharp.dll",
+   "size": 248320,
+   "sha256": "0113ac17878d4fe992fa487c4fd9a8fa3850d4fa4b64cab45ecf782a3d6fef7a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Plugins/ARM64/VivoxNative.dll",
+   "size": 743856,
+   "sha256": "a5ae2c8b66e7c3c0c202b85e11927c34105705bf8e3783f5046c07276abc6eb3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Plugins/ARM64/vivoxsdk.dll",
+   "size": 16291048,
+   "sha256": "380da05f07dd55382620098d050001eff87e91f6988e7c6010c4d68c84552bc2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Plugins/x86_64/VivoxNative.dll",
+   "size": 747952,
+   "sha256": "f38e2154a3a24d56c6e06557adda17152849ead2626cc8f3a6ca0ca3443e1433",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Plugins/x86_64/lib_burst_generated.dll",
+   "size": 777216,
+   "sha256": "f1cca58ea13af6514744fefb2e70fbfff798d1765aa741993beb615cee32777e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Plugins/x86_64/vivoxsdk.dll",
+   "size": 16874728,
+   "sha256": "1441d8764b34d872543da513e1e6151936e63ae63eb11dbdd90006757ad56fa3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Resources/unity default resources",
+   "size": 5923140,
+   "sha256": "fb2492cd1ad7c38dda8a4ce5f1a1fb57edcff44e3ae250b263e44beae3660ec4",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/Resources/unity_builtin_extra",
+   "size": 402264,
+   "sha256": "b714b4d39424f162162ca8aac016a66ca80070cc51dafdead7ce6b54f7250ba8",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/RuntimeInitializeOnLoads.json",
+   "size": 11510,
+   "sha256": "fc0b336898fde7a21ee10baf3d98a3e2241860525a8e8da4e91df31066ba9711",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/ScriptingAssemblies.json",
+   "size": 4592,
+   "sha256": "351b6065d68ffed26c0a378c245f78d8845f6183d7b3b7bc2992aac72c3769fe",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/StreamingAssets/SkalaCraftIntro.webm",
+   "size": 1333393,
+   "sha256": "742588d6f6e43ad8f6658710858d16ad7f4dbd780aadd72fd72f590fcb4615b1",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/StreamingAssets/UnityServicesProjectConfiguration.json",
+   "size": 3617,
+   "sha256": "a39ceed0abe942fdc9fa23d650fdec5b01dc34811d41697aaa22e77761b45642",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/app.info",
+   "size": 35,
+   "sha256": "4fcb956a3f6f15c514c41d253adf965a7b03a111973e7d0c6d72894d53ff4012",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/boot.config",
+   "size": 156,
+   "sha256": "8aee9d960aaa281c81f73a82c3c20ee3782bafd55354bdb8e1cbbc8729ba7dec",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/globalgamemanagers",
+   "size": 167812,
+   "sha256": "79b1dfdc70d72223c3976d0d4dca1e03e1972978a0b584ff4863cca6bc1c0115",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/globalgamemanagers.assets",
+   "size": 371828,
+   "sha256": "bc3dbec20aa4b357e89958e10118354b52e4261f9e98a20f515a47b7d1ac9615",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/globalgamemanagers.assets.resS",
+   "size": 2796240,
+   "sha256": "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level0",
+   "size": 1568,
+   "sha256": "e6c0cfe66468b7f392dd10359aa09a90eaed3bb92096f3246211751543344f41",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level1",
+   "size": 1200,
+   "sha256": "fb8464fe442e24916f77bf2798a323451ff5a4a911f1b88ce39855654ea335f7",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level2",
+   "size": 236352,
+   "sha256": "a4a139f423ef07af21c918127804e2ae8a143e6ed0c562c2be574f056959cbab",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level3",
+   "size": 289456,
+   "sha256": "c827789937337d60264e0bce6e42e8e33034e6eca914d58f809bf56cb1ad048f",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level4",
+   "size": 3025004,
+   "sha256": "47c0fbe11d4adb5ace6a72a67283f668a738c1aa2ed5b22ddcf18fed4e3915cd",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level5",
+   "size": 1721192,
+   "sha256": "daff48e60bb78dabe55da8e3517ceaac59ded77b231d0fd8a1499d5b53cadc17",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level5.resS",
+   "size": 2649280,
+   "sha256": "e49d2fc6f5b05549282ce58d02ccd09a98867e57f1a8e3208aa71f961229d6ac",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/level6",
+   "size": 1077564,
+   "sha256": "1e35daf5d9d3ecac87ac9367e134d46fdb78db5f983e16c2c4c838700d63a153",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/resources.assets",
+   "size": 148533700,
+   "sha256": "2b6cb93b23b87827ca0cdc1bcb14cac0051e7541b4806d20960b1aa4bf7fd999",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/resources.assets.resS",
+   "size": 200801136,
+   "sha256": "a5567bb1e87ba2e58645c95499c30b52f8ce82efd1e9af624771354d019a6ca8",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/resources.resource",
+   "size": 3415232,
+   "sha256": "94774345f6f76c90ac40d2e18fe293f44f03490cb45f3396952c4bccc25c8f3a",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets0.assets",
+   "size": 7920,
+   "sha256": "ffc019750524d81275d644d0ca69db09e4e8a795cf612a6c1b7e16d68517a193",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets0.assets.resS",
+   "size": 524288,
+   "sha256": "393efe6399536384aa91bdfc4e64f244b4d3e1fbb6a4ff145c483ffee64ccb36",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets1.assets",
+   "size": 361,
+   "sha256": "0ebe96345463e333e1ecd97172a8da7a72cafaa3f189f08f3865d1f90be72f91",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets2.assets",
+   "size": 16220484,
+   "sha256": "37e5f75bef07c1ba7c14c484a05effccbe3dfad0cf57230bfb797a4f9d3a07b2",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets2.assets.resS",
+   "size": 1515551600,
+   "sha256": "a00b3ac3cc080b21e1648d537b411415ede7612b02c9c9739af8924eb5514437",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets3.assets",
+   "size": 21823700,
+   "sha256": "222d3b4b7a1c6955d09b86a6b44ec9c74a189a3840653361827dc482cf1a0dd3",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets3.assets.resS",
+   "size": 1436046208,
+   "sha256": "92bdd80d90d73fc7017e32e2578e5f1d082a43bd3f1a60435e19d6db8b736d1e",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets4.assets",
+   "size": 76961504,
+   "sha256": "08e6d40555ec65079d949b1abe4cf17e50447776c9a436849cd841177e56e63b",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets4.assets.resS",
+   "size": 201326592,
+   "sha256": "ee65fbc6cace62f245396fa4c2405612caf896f4b2517413c44c55399029103d",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets5.assets",
+   "size": 211512960,
+   "sha256": "b71dbac36bc685729ede598400b10f853caa7d5558444f611630ed1526547b02",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets5.assets.resS",
+   "size": 1118132272,
+   "sha256": "5b332aa28d8694d1c760c038813f1d0b83ff339f4c39df29db00ff146185e8b1",
+   "parts": []
+  },
+  {
+   "path": "MahalledenArkadaslar_Data/sharedassets6.assets",
+   "size": 8736,
+   "sha256": "bd425e5ebf2b21e60d3d785025b924e834a1f388a0c9ce2a1bb19d63637effa5",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
+   "size": 611248,
+   "sha256": "1765a12f381aa37c110c12f45f5013a6b6da73cc1268a37e9117fa6da3102b7f",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
+   "size": 7828912,
+   "sha256": "4ea64aa2c09be86db7341e5c9001e1266b1cf765a3ceca4d798efb7b4dcaec1a",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
+   "size": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
+   "size": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
+   "size": 29066,
+   "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
+   "size": 2622,
+   "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
+   "size": 11635,
+   "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
+   "size": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
+   "size": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
+   "size": 33598,
+   "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
+   "size": 2622,
+   "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
+   "size": 18802,
+   "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
+   "size": 1605,
+   "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
+   "size": 60575,
+   "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
+   "size": 34056,
+   "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
+   "size": 2622,
+   "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
+   "size": 18811,
+   "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/browscap.ini",
+   "size": 311984,
+   "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/config",
+   "size": 3815,
+   "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
+   "parts": []
+  },
+  {
+   "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
+   "size": 25817,
+   "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
+   "parts": []
+  },
+  {
+   "path": "UnityCrashHandler64.exe",
+   "size": 1621936,
+   "sha256": "d688f97ade767aba911cbf5b564130d122705f97159c3810c925a36613440d6d",
+   "parts": []
+  },
+  {
+   "path": "UnityPlayer.dll",
+   "size": 36587952,
+   "sha256": "fc749fc75aaf743cf5f666a849a4bb06bcf8f4bf188e1230451f2ac399c8c500",
+   "parts": []
+  }
+ ]
+}
